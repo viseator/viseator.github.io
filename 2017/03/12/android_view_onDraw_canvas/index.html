@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width">
-<meta name="theme-color" content="#F5F5F5"><meta name="generator" content="Hexo 6.2.0">
-
+<meta name="theme-color" content="#F5F5F5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: dark)"><meta name="generator" content="Hexo 8.1.2">
 
   <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
@@ -12,21 +12,21 @@
   <link rel="mask-icon" href="/images/logo.svg" color="#F5F5F5">
   <link rel="manifest" href="/images/manifest.json">
 
-<link rel="stylesheet" href="/css/main.css">
+<link rel="stylesheet" href="/css/main.css?v=8.29.1">
 
-<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato:300,300italic,400,400italic,700,700italic%7CAladin:300,300italic,400,400italic,700,700italic%7CPT+Mono:300,300italic,400,400italic,700,700italic&display=swap&subset=latin,latin-ext">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Aladin:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=PT+Mono:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap&subset=latin,latin-ext">
 
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" integrity="sha256-DfWjNxDkM94fVBWx1H5BMMp0Zq7luBlV8QRcSES7s+0=" crossorigin="anonymous">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha256-4Lad8m4ZWW1Lgb9+sMVLYEfnIh7BjV1NQMEe79Pviks=" crossorigin="anonymous">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
 
-<script class="next-config" data-name="main" type="application/json">{"hostname":"www.viseator.com","root":"/","images":"/images","scheme":"Mist","darkmode":false,"version":"8.12.1","exturl":false,"sidebar":{"position":"right","display":"post","padding":18,"offset":12},"copycode":{"enable":true,"style":null},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":"livere","storage":true,"lazyload":false,"nav":null,"activeClass":"livere"},"stickytabs":false,"motion":{"enable":true,"async":false,"transition":{"post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"},"algolia":{"appID":"HYRROWXF5U","apiKey":"24035990f7a74ccf1ec2cf8d264b6207","indexName":"vir","hits":{"per_page":10}}}</script><script src="/js/config.js"></script>
+<script class="next-config" data-name="main" type="application/json">{"hostname":"www.viseator.com","root":"/","images":"/images","scheme":"Mist","darkmode":true,"version":"8.29.1","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":"livere","storage":true,"lazyload":false,"nav":null,"activeClass":"livere"},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"},"algolia":{"appID":"HYRROWXF5U","apiKey":"24035990f7a74ccf1ec2cf8d264b6207","indexName":"vir","hits":{"per_page":10}}}</script><script src="/js/config.js?v=8.29.1" defer></script>
 
-    <meta name="description" content="draw()方法经过对View的测量与布局过程后，下面就到了真正的View绘制的过程了。这个过程从调用根View的draw()方法开始：（省略部分代码） 1234567891011121314151617181920212223242526272829303132333435363738394041424344454647public void draw(Canvas canvas) &amp;#123;">
+    <meta name="description" content="draw()方法经过对View的测量与布局过程后，下面就到了真正的View绘制的过程了。这个过程从调用根View的draw()方法开始：（省略部分代码） 1234567891011121314151617181920212223242526272829303132333435363738394041424344454647public void draw(Canvas canvas) &#123;">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Android View绘制（四）onDraw过程与Canvas Bitmap">
 <meta property="og:url" content="https://www.viseator.com/2017/03/12/android_view_onDraw_canvas/index.html">
 <meta property="og:site_name" content="viseator&#39;s blog">
-<meta property="og:description" content="draw()方法经过对View的测量与布局过程后，下面就到了真正的View绘制的过程了。这个过程从调用根View的draw()方法开始：（省略部分代码） 1234567891011121314151617181920212223242526272829303132333435363738394041424344454647public void draw(Canvas canvas) &amp;#123;">
+<meta property="og:description" content="draw()方法经过对View的测量与布局过程后，下面就到了真正的View绘制的过程了。这个过程从调用根View的draw()方法开始：（省略部分代码） 1234567891011121314151617181920212223242526272829303132333435363738394041424344454647public void draw(Canvas canvas) &#123;">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://www.viseator.com/images/canvas_bitmap.jpg">
 <meta property="article:published_time" content="2017-03-12T08:29:40.000Z">
@@ -41,24 +41,43 @@
 <link rel="canonical" href="https://www.viseator.com/2017/03/12/android_view_onDraw_canvas/">
 
 
-
 <script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-CN","comments":true,"permalink":"https://www.viseator.com/2017/03/12/android_view_onDraw_canvas/","path":"2017/03/12/android_view_onDraw_canvas/","title":"Android View绘制（四）onDraw过程与Canvas Bitmap"}</script>
 
 <script class="next-config" data-name="calendar" type="application/json">""</script>
 <title>Android View绘制（四）onDraw过程与Canvas Bitmap | viseator's blog</title>
   
     <script async src="https://www.googletagmanager.com/gtag/js?id=UA-93455229-1"></script>
-  <script class="next-config" data-name="google_analytics" type="application/json">{"tracking_id":"UA-93455229-1","only_pageview":false}</script>
-  <script src="/js/third-party/analytics/google-analytics.js"></script>
+  <script class="next-config" data-name="google_analytics" type="application/json">{"tracking_id":"UA-93455229-1","only_pageview":false,"measure_protocol_api_secret":null}</script>
+  <script src="/js/third-party/analytics/google-analytics.js?v=8.29.1" defer></script>
 
-  <script src="/js/third-party/analytics/baidu-analytics.js"></script>
+  <script src="/js/third-party/analytics/baidu-analytics.js?v=8.29.1" defer></script>
   <script async src="https://hm.baidu.com/hm.js?825cced91f7243ff630582af2a1a81d7"></script>
 
 
 
 
+
+
+
+  
+<script src="/js/utils.js?v=8.29.1" defer></script><script src="/js/motion.js?v=8.29.1" defer></script><script src="/js/sidebar.js?v=8.29.1" defer></script><script src="/js/next-boot.js?v=8.29.1" defer></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/algoliasearch/5.57.0/lite/builds/browser.umd.js" integrity="sha256-NJrnXIMFVRGMM2IieD83YpTvsPPIFKKyj4K/MNyTRQU=" crossorigin="anonymous" defer></script><script src="/js/third-party/search/algolia-search.js?v=8.29.1" defer></script>
+
+
+
+
+
+
+
+  
+
+
+
+
+
   <noscript>
-    <link rel="stylesheet" href="/css/noscript.css">
+    <link rel="stylesheet" href="/css/noscript.css?v=8.29.1">
   </noscript>
 </head>
 
@@ -66,14 +85,10 @@
   <div class="headband"></div>
 
   <main class="main">
-    <header class="header" itemscope itemtype="http://schema.org/WPHeader">
-      <div class="header-inner"><div class="site-brand-container">
-  <div class="site-nav-toggle">
-    <div class="toggle" aria-label="切换导航栏" role="button">
-        <span class="toggle-line"></span>
-        <span class="toggle-line"></span>
-        <span class="toggle-line"></span>
-    </div>
+    <div class="column">
+      <header class="header" itemscope itemtype="http://schema.org/WPHeader"><div class="site-brand-container">
+  <div class="site-nav-search popup-trigger" aria-label="搜索" role="button">
+      <i class="fa fa-search fa-fw fa-lg"></i>
   </div>
 
   <div class="site-meta">
@@ -86,10 +101,8 @@
       <p class="site-subtitle" itemprop="description">吴迪的博客</p>
   </div>
 
-  <div class="site-nav-right">
-    <div class="toggle popup-trigger">
-        <i class="fa fa-search fa-fw fa-lg"></i>
-    </div>
+  <div class="site-nav-toggle" aria-label="切换导航栏" role="button">
+      <i class="fa fa-ellipsis fa-fw fa-lg"></i>
   </div>
 </div>
 
@@ -106,34 +119,33 @@
 
 
 
-  <div class="search-pop-overlay">
-    <div class="popup search-popup"><div class="search-header">
-  <span class="search-icon">
-    <i class="fa fa-search"></i>
-  </span>
-  <div class="search-input-container"></div>
-  <span class="popup-btn-close" role="button">
-    <i class="fa fa-times-circle"></i>
-  </span>
-</div>
-<div class="search-result-container">
-  <div class="algolia-stats"><hr></div>
-  <div class="algolia-hits"></div>
-  <div class="algolia-pagination"></div>
-</div>
-
+  
+  <template id="search-popup-template"><div class="search-pop-overlay">
+    <div class="popup search-popup">
+      <div class="search-header">
+        <span class="search-icon">
+          <i class="fa fa-search"></i>
+        </span>
+        <div class="search-input-container">
+          <input autocomplete="off" autocapitalize="off" maxlength="80"
+                placeholder="搜索..." spellcheck="false"
+                type="search" class="search-input">
+        </div>
+        <span class="popup-btn-close" role="button">
+          <i class="fa fa-times-circle"></i>
+        </span>
+      </div>
+      <div class="search-result-container">
+        <div class="search-result-icon">
+          <i class="fab fa-algolia fa-5x"></i>
+        </div>
+      </div>
     </div>
-  </div>
+  </div></template>
 
-</div>
+</header>
         
   
-  <div class="toggle sidebar-toggle" role="button">
-    <span class="toggle-line"></span>
-    <span class="toggle-line"></span>
-    <span class="toggle-line"></span>
-  </div>
-
   <aside class="sidebar">
 
     <div class="sidebar-inner sidebar-nav-active sidebar-toc-active">
@@ -154,13 +166,13 @@
         <!--/noindex-->
 
         <div class="site-overview-wrap sidebar-panel">
-          <div class="site-author site-overview-item animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
+          <div class="site-author animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
     <img class="site-author-image" itemprop="image" alt="viseator(吴迪)"
       src="/images/avatar.jpg">
   <p class="site-author-name" itemprop="name">viseator(吴迪)</p>
   <div class="site-description" itemprop="description">永远欣赏那些可以行我所不能行之事的人</div>
 </div>
-<div class="site-state-wrap site-overview-item animated">
+<div class="site-state-wrap animated">
   <nav class="site-state">
       <div class="site-state-item site-state-posts">
         <a href="/archives">
@@ -180,67 +192,57 @@
       </div>
   </nav>
 </div>
-  <div class="links-of-author site-overview-item animated">
+  <div class="links-of-author animated">
       <span class="links-of-author-item">
-        <a href="https://github.com/viseator" title="GitHub → https:&#x2F;&#x2F;github.com&#x2F;viseator" rel="noopener" target="_blank"><i class="fab fa-github fa-fw"></i>GitHub</a>
+        <a href="https://github.com/viseator" title="GitHub → https:&#x2F;&#x2F;github.com&#x2F;viseator" rel="noopener me" target="_blank"><i class="fab fa-github fa-fw"></i>GitHub</a>
       </span>
       <span class="links-of-author-item">
-        <a href="mailto:viseator@gmail.com" title="E-Mail → mailto:viseator@gmail.com" rel="noopener" target="_blank"><i class="fa fa-envelope fa-fw"></i>E-Mail</a>
+        <a href="mailto:viseator@gmail.com" title="E-Mail → mailto:viseator@gmail.com" rel="noopener me" target="_blank"><i class="fa fa-envelope fa-fw"></i>E-Mail</a>
       </span>
   </div>
-  <div class="cc-license site-overview-item animated" itemprop="license">
+  <div class="cc-license animated" itemprop="license">
     <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh" class="cc-opacity" rel="noopener" target="_blank"><img src="https://cdnjs.cloudflare.com/ajax/libs/creativecommons-vocabulary/2020.11.3/assets/license_badges/small/by_nc_sa.svg" alt="Creative Commons"></a>
-  </div>
-
-
-  <div class="links-of-blogroll site-overview-item animated">
-    <div class="links-of-blogroll-title"><i class="fa fa-link fa-fw"></i>
-      Links
-    </div>
-    <ul class="links-of-blogroll-list">
-        <li class="links-of-blogroll-item">
-          <a href="https://www.hustunique.com/" title="https:&#x2F;&#x2F;www.hustunique.com&#x2F;" rel="noopener" target="_blank">UniqueStudio</a>
-        </li>
-        <li class="links-of-blogroll-item">
-          <a href="http://blog.codedragon.tech/" title="http:&#x2F;&#x2F;blog.codedragon.tech&#x2F;" rel="noopener" target="_blank">BlackDragon</a>
-        </li>
-        <li class="links-of-blogroll-item">
-          <a href="http://imzhwk.com/" title="http:&#x2F;&#x2F;imzhwk.com&#x2F;" rel="noopener" target="_blank">imzhwk</a>
-        </li>
-        <li class="links-of-blogroll-item">
-          <a href="http://moe.petnakanojo.com/" title="http:&#x2F;&#x2F;moe.petnakanojo.com&#x2F;" rel="noopener" target="_blank">PetnaKanojo</a>
-        </li>
-        <li class="links-of-blogroll-item">
-          <a href="http://alexandertang.cn/" title="http:&#x2F;&#x2F;alexandertang.cn&#x2F;" rel="noopener" target="_blank">Alexander</a>
-        </li>
-        <li class="links-of-blogroll-item">
-          <a href="https://qzwlecr.github.io/" title="https:&#x2F;&#x2F;qzwlecr.github.io&#x2F;" rel="noopener" target="_blank">qzwlecr</a>
-        </li>
-        <li class="links-of-blogroll-item">
-          <a href="http://www.kurokoi.moe/" title="http:&#x2F;&#x2F;www.kurokoi.moe&#x2F;" rel="noopener" target="_blank">Kurokoi</a>
-        </li>
-    </ul>
   </div>
 
         </div>
       </div>
     </div>
-  </aside>
-  <div class="sidebar-dimmer"></div>
-
-
-    </header>
 
     
-  <div class="back-to-top" role="button" aria-label="返回顶部">
-    <i class="fa fa-arrow-up"></i>
-    <span>0%</span>
-  </div>
+    <div class="sidebar-inner sidebar-blogroll">
+      <div class="links-of-blogroll animated">
+        <div class="links-of-blogroll-title"><i class="fa fa-link fa-fw"></i>
+          链接
+        </div>
+        <ul class="links-of-blogroll-list">
+            <li class="links-of-blogroll-item">
+              <a href="https://www.hustunique.com/" title="https:&#x2F;&#x2F;www.hustunique.com&#x2F;" rel="noopener" target="_blank">UniqueStudio</a>
+            </li>
+            <li class="links-of-blogroll-item">
+              <a href="http://blog.codedragon.tech/" title="http:&#x2F;&#x2F;blog.codedragon.tech&#x2F;" rel="noopener" target="_blank">BlackDragon</a>
+            </li>
+            <li class="links-of-blogroll-item">
+              <a href="http://imzhwk.com/" title="http:&#x2F;&#x2F;imzhwk.com&#x2F;" rel="noopener" target="_blank">imzhwk</a>
+            </li>
+            <li class="links-of-blogroll-item">
+              <a href="http://moe.petnakanojo.com/" title="http:&#x2F;&#x2F;moe.petnakanojo.com&#x2F;" rel="noopener" target="_blank">PetnaKanojo</a>
+            </li>
+            <li class="links-of-blogroll-item">
+              <a href="http://alexandertang.cn/" title="http:&#x2F;&#x2F;alexandertang.cn&#x2F;" rel="noopener" target="_blank">Alexander</a>
+            </li>
+            <li class="links-of-blogroll-item">
+              <a href="https://qzwlecr.github.io/" title="https:&#x2F;&#x2F;qzwlecr.github.io&#x2F;" rel="noopener" target="_blank">qzwlecr</a>
+            </li>
+            <li class="links-of-blogroll-item">
+              <a href="http://www.kurokoi.moe/" title="http:&#x2F;&#x2F;www.kurokoi.moe&#x2F;" rel="noopener" target="_blank">Kurokoi</a>
+            </li>
+        </ul>
+      </div>
+    </div>
+  </aside>
 
-<noscript>
-  <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
-</noscript>
 
+    </div>
 
     <div class="main-inner post posts-expand">
 
@@ -306,13 +308,6 @@
     </span>
 
   
-    <span id="/2017/03/12/android_view_onDraw_canvas/" class="post-meta-item leancloud_visitors" data-flag-title="Android View绘制（四）onDraw过程与Canvas Bitmap" title="阅读次数">
-      <span class="post-meta-item-icon">
-        <i class="far fa-eye"></i>
-      </span>
-      <span class="post-meta-item-text">阅读次数：</span>
-      <span class="leancloud-visitors-count"></span>
-    </span>
 </div>
 
         </div>
@@ -321,27 +316,29 @@
     
     
     
-    <div class="post-body" itemprop="articleBody">
-        <h2 id="draw-方法"><a href="#draw-方法" class="headerlink" title="draw()方法"></a>draw()方法</h2><p>经过对<code>View</code>的<a target="_blank" rel="noopener" href="http://www.viseator.xyz/2017/03/10/android_view_onMeasure/">测量</a>与<a target="_blank" rel="noopener" href="http://www.viseator.xyz/2017/03/12/android_view_onLayout/">布局</a>过程后，下面就到了真正的<code>View</code>绘制的过程了。这个过程从调用根<code>View</code>的<code>draw()</code>方法开始：（省略部分代码）</p>
-<figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br><span class="line">40</span><br><span class="line">41</span><br><span class="line">42</span><br><span class="line">43</span><br><span class="line">44</span><br><span class="line">45</span><br><span class="line">46</span><br><span class="line">47</span><br></pre></td><td class="code"><pre><span class="line"><span class="function"><span class="keyword">public</span> <span class="keyword">void</span> <span class="title">draw</span><span class="params">(Canvas canvas)</span> </span>&#123;</span><br><span class="line">    <span class="keyword">final</span> <span class="keyword">int</span> privateFlags = mPrivateFlags;</span><br><span class="line">    <span class="keyword">final</span> <span class="keyword">boolean</span> dirtyOpaque = (privateFlags &amp; PFLAG_DIRTY_MASK) == PFLAG_DIRTY_OPAQUE &amp;&amp;</span><br><span class="line">            (mAttachInfo == <span class="keyword">null</span> || !mAttachInfo.mIgnoreDirtyState);</span><br><span class="line">    mPrivateFlags = (privateFlags &amp; ~PFLAG_DIRTY_MASK) | PFLAG_DRAWN;</span><br><span class="line"></span><br><span class="line">    <span class="comment">/*</span></span><br><span class="line"><span class="comment">     * Draw traversal performs several drawing steps which must be executed</span></span><br><span class="line"><span class="comment">     * in the appropriate order:</span></span><br><span class="line"><span class="comment">     *</span></span><br><span class="line"><span class="comment">     *      1. Draw the background</span></span><br><span class="line"><span class="comment">     *      2. If necessary, save the canvas&#x27; layers to prepare for fading</span></span><br><span class="line"><span class="comment">     *      3. Draw view&#x27;s content</span></span><br><span class="line"><span class="comment">     *      4. Draw children</span></span><br><span class="line"><span class="comment">     *      5. If necessary, draw the fading edges and restore layers</span></span><br><span class="line"><span class="comment">     *      6. Draw decorations (scrollbars for instance)</span></span><br><span class="line"><span class="comment">     */</span></span><br><span class="line"></span><br><span class="line">    <span class="comment">// Step 1, draw the background, if needed</span></span><br><span class="line">    <span class="keyword">int</span> saveCount;</span><br><span class="line"></span><br><span class="line">    <span class="keyword">if</span> (!dirtyOpaque) &#123;</span><br><span class="line">        drawBackground(canvas);</span><br><span class="line">    &#125;</span><br><span class="line"></span><br><span class="line">    <span class="comment">// skip step 2 &amp; 5 if possible (common case)</span></span><br><span class="line">    <span class="keyword">final</span> <span class="keyword">int</span> viewFlags = mViewFlags;</span><br><span class="line">    <span class="keyword">boolean</span> horizontalEdges = (viewFlags &amp; FADING_EDGE_HORIZONTAL) != <span class="number">0</span>;</span><br><span class="line">    <span class="keyword">boolean</span> verticalEdges = (viewFlags &amp; FADING_EDGE_VERTICAL) != <span class="number">0</span>;</span><br><span class="line">    <span class="keyword">if</span> (!verticalEdges &amp;&amp; !horizontalEdges) &#123;</span><br><span class="line">        <span class="comment">// Step 3, draw the content</span></span><br><span class="line">        <span class="keyword">if</span> (!dirtyOpaque) onDraw(canvas);</span><br><span class="line"></span><br><span class="line">        <span class="comment">// Step 4, draw the children</span></span><br><span class="line">        dispatchDraw(canvas);</span><br><span class="line"></span><br><span class="line">        <span class="comment">// Overlay is part of the content and draws beneath Foreground</span></span><br><span class="line">        <span class="keyword">if</span> (mOverlay != <span class="keyword">null</span> &amp;&amp; !mOverlay.isEmpty()) &#123;</span><br><span class="line">            mOverlay.getOverlayView().dispatchDraw(canvas);</span><br><span class="line">        &#125;</span><br><span class="line"></span><br><span class="line">        <span class="comment">// Step 6, draw decorations (foreground, scrollbars)</span></span><br><span class="line">        onDrawForeground(canvas);</span><br><span class="line"></span><br><span class="line">        <span class="comment">// we&#x27;re done...</span></span><br><span class="line">        <span class="keyword">return</span>;</span><br><span class="line">    &#125;</span><br></pre></td></tr></table></figure>
+    <div class="post-body" itemprop="articleBody"><h2 id="draw-方法"><a href="#draw-方法" class="headerlink" title="draw()方法"></a>draw()方法</h2><p>经过对<code>View</code>的<a target="_blank" rel="noopener" href="http://www.viseator.xyz/2017/03/10/android_view_onMeasure/">测量</a>与<a target="_blank" rel="noopener" href="http://www.viseator.xyz/2017/03/12/android_view_onLayout/">布局</a>过程后，下面就到了真正的<code>View</code>绘制的过程了。这个过程从调用根<code>View</code>的<code>draw()</code>方法开始：（省略部分代码）</p>
+<figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br><span class="line">40</span><br><span class="line">41</span><br><span class="line">42</span><br><span class="line">43</span><br><span class="line">44</span><br><span class="line">45</span><br><span class="line">46</span><br><span class="line">47</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">public</span> <span class="type">void</span> <span class="title function_">draw</span><span class="params">(Canvas canvas)</span> &#123;</span><br><span class="line">    <span class="keyword">final</span> <span class="type">int</span> <span class="variable">privateFlags</span> <span class="operator">=</span> mPrivateFlags;</span><br><span class="line">    <span class="keyword">final</span> <span class="type">boolean</span> <span class="variable">dirtyOpaque</span> <span class="operator">=</span> (privateFlags &amp; PFLAG_DIRTY_MASK) == PFLAG_DIRTY_OPAQUE &amp;&amp;</span><br><span class="line">            (mAttachInfo == <span class="literal">null</span> || !mAttachInfo.mIgnoreDirtyState);</span><br><span class="line">    mPrivateFlags = (privateFlags &amp; ~PFLAG_DIRTY_MASK) | PFLAG_DRAWN;</span><br><span class="line"></span><br><span class="line">    <span class="comment">/*</span></span><br><span class="line"><span class="comment">     * Draw traversal performs several drawing steps which must be executed</span></span><br><span class="line"><span class="comment">     * in the appropriate order:</span></span><br><span class="line"><span class="comment">     *</span></span><br><span class="line"><span class="comment">     *      1. Draw the background</span></span><br><span class="line"><span class="comment">     *      2. If necessary, save the canvas&#x27; layers to prepare for fading</span></span><br><span class="line"><span class="comment">     *      3. Draw view&#x27;s content</span></span><br><span class="line"><span class="comment">     *      4. Draw children</span></span><br><span class="line"><span class="comment">     *      5. If necessary, draw the fading edges and restore layers</span></span><br><span class="line"><span class="comment">     *      6. Draw decorations (scrollbars for instance)</span></span><br><span class="line"><span class="comment">     */</span></span><br><span class="line"></span><br><span class="line">    <span class="comment">// Step 1, draw the background, if needed</span></span><br><span class="line">    <span class="type">int</span> saveCount;</span><br><span class="line"></span><br><span class="line">    <span class="keyword">if</span> (!dirtyOpaque) &#123;</span><br><span class="line">        drawBackground(canvas);</span><br><span class="line">    &#125;</span><br><span class="line"></span><br><span class="line">    <span class="comment">// skip step 2 &amp; 5 if possible (common case)</span></span><br><span class="line">    <span class="keyword">final</span> <span class="type">int</span> <span class="variable">viewFlags</span> <span class="operator">=</span> mViewFlags;</span><br><span class="line">    <span class="type">boolean</span> <span class="variable">horizontalEdges</span> <span class="operator">=</span> (viewFlags &amp; FADING_EDGE_HORIZONTAL) != <span class="number">0</span>;</span><br><span class="line">    <span class="type">boolean</span> <span class="variable">verticalEdges</span> <span class="operator">=</span> (viewFlags &amp; FADING_EDGE_VERTICAL) != <span class="number">0</span>;</span><br><span class="line">    <span class="keyword">if</span> (!verticalEdges &amp;&amp; !horizontalEdges) &#123;</span><br><span class="line">        <span class="comment">// Step 3, draw the content</span></span><br><span class="line">        <span class="keyword">if</span> (!dirtyOpaque) onDraw(canvas);</span><br><span class="line"></span><br><span class="line">        <span class="comment">// Step 4, draw the children</span></span><br><span class="line">        dispatchDraw(canvas);</span><br><span class="line"></span><br><span class="line">        <span class="comment">// Overlay is part of the content and draws beneath Foreground</span></span><br><span class="line">        <span class="keyword">if</span> (mOverlay != <span class="literal">null</span> &amp;&amp; !mOverlay.isEmpty()) &#123;</span><br><span class="line">            mOverlay.getOverlayView().dispatchDraw(canvas);</span><br><span class="line">        &#125;</span><br><span class="line"></span><br><span class="line">        <span class="comment">// Step 6, draw decorations (foreground, scrollbars)</span></span><br><span class="line">        onDrawForeground(canvas);</span><br><span class="line"></span><br><span class="line">        <span class="comment">// we&#x27;re done...</span></span><br><span class="line">        <span class="keyword">return</span>;</span><br><span class="line">    &#125;</span><br></pre></td></tr></table></figure>
+
 <p>这段源码来自于<code>View</code>，过程非常清晰，执行了以下的步骤（如果需要）：</p>
 <ol>
-<li> 27-30行进行判断是否跳过注释中的第2、5步，通常情况跳过</li>
-<li> 22-24行，进行背景的绘制</li>
-<li> 32行，调用<code>onDraw()</code>方法进行自身的绘制</li>
-<li> 35行，调用<code>dispatchDraw()</code>方法，进行子<code>View</code>的绘制（调用子<code>View</code>的<code>draw()</code>方法），同时也表明了子<code>View</code>的绘制在自身之后这一顺序</li>
-<li> 43行，进行前景的绘制，一般为装饰组件，如滚动条等</li>
+<li>27-30行进行判断是否跳过注释中的第2、5步，通常情况跳过</li>
+<li>22-24行，进行背景的绘制</li>
+<li>32行，调用<code>onDraw()</code>方法进行自身的绘制</li>
+<li>35行，调用<code>dispatchDraw()</code>方法，进行子<code>View</code>的绘制（调用子<code>View</code>的<code>draw()</code>方法），同时也表明了子<code>View</code>的绘制在自身之后这一顺序</li>
+<li>43行，进行前景的绘制，一般为装饰组件，如滚动条等</li>
 </ol>
-<a id="more"></a>
+<span id="more"></span>
 
 <h2 id="dispatchDraw-方法"><a href="#dispatchDraw-方法" class="headerlink" title="dispatchDraw()方法"></a>dispatchDraw()方法</h2><p><code>onDraw()</code>方法先不谈，看看<code>dispatchDraw()</code>方法做了什么，以<code>ViewGroup</code>为例：(省略部分代码)</p>
-<figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta">@Override</span></span><br><span class="line"><span class="function"><span class="keyword">protected</span> <span class="keyword">void</span> <span class="title">dispatchDraw</span><span class="params">(Canvas canvas)</span> </span>&#123;</span><br><span class="line">  <span class="keyword">for</span> (<span class="keyword">int</span> i = <span class="number">0</span>; i &lt; childrenCount; i++) &#123;</span><br><span class="line">    <span class="keyword">if</span> ((transientChild.mViewFlags &amp; VISIBILITY_MASK) == VISIBLE ||</span><br><span class="line">        transientChild.getAnimation() != <span class="keyword">null</span>) &#123;</span><br><span class="line">      more |= drawChild(canvas, transientChild, drawingTime);</span><br><span class="line">    &#125;</span><br><span class="line">  &#125;</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="function"><span class="keyword">protected</span> <span class="keyword">boolean</span> <span class="title">drawChild</span><span class="params">(Canvas canvas, View child, <span class="keyword">long</span> drawingTime)</span> </span>&#123;</span><br><span class="line">  <span class="keyword">return</span> child.draw(canvas, <span class="keyword">this</span>, drawingTime);</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+<figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta">@Override</span></span><br><span class="line"><span class="keyword">protected</span> <span class="type">void</span> <span class="title function_">dispatchDraw</span><span class="params">(Canvas canvas)</span> &#123;</span><br><span class="line">  <span class="keyword">for</span> (<span class="type">int</span> <span class="variable">i</span> <span class="operator">=</span> <span class="number">0</span>; i &lt; childrenCount; i++) &#123;</span><br><span class="line">    <span class="keyword">if</span> ((transientChild.mViewFlags &amp; VISIBILITY_MASK) == VISIBLE ||</span><br><span class="line">        transientChild.getAnimation() != <span class="literal">null</span>) &#123;</span><br><span class="line">      more |= drawChild(canvas, transientChild, drawingTime);</span><br><span class="line">    &#125;</span><br><span class="line">  &#125;</span><br><span class="line">&#125;</span><br><span class="line"></span><br><span class="line"><span class="keyword">protected</span> <span class="type">boolean</span> <span class="title function_">drawChild</span><span class="params">(Canvas canvas, View child, <span class="type">long</span> drawingTime)</span> &#123;</span><br><span class="line">  <span class="keyword">return</span> child.draw(canvas, <span class="built_in">this</span>, drawingTime);</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
 <p>简单来看，依次调用了子<code>View</code>的<code>draw()</code>方法。所以对于有子<code>View</code>的<code>ViewGroup</code>， 我们需要重写这个方法来决定子<code>View</code>绘制的顺序。</p>
 <h2 id="Canvas-Bitmap-Surface间的联系"><a href="#Canvas-Bitmap-Surface间的联系" class="headerlink" title="Canvas Bitmap Surface间的联系"></a>Canvas Bitmap Surface间的联系</h2><p>背景与前景绘制的过程一般不由我们控制，自定义<code>View</code>时关键的内容就在<code>onDraw()</code>方法中。</p>
 <p>你可能已经发现，在这些<code>View</code>绘制过程中的函数都具有一个参数<code>Canvas</code>，这个<code>Canvas</code>字面意义上为画布，那它实际上是什么，又在绘制过程中起着什么样的重要作用呢？</p>
 <p>我们可以把<code>Canvas</code>看作是系统给予我们的一个虚拟的对象，或者说是我们绘制图形的一个中介，<code>Canvas</code>具有一系列的方法可以供我们调用来直观地绘制图形，我们对于<code>Canvas</code>的所有操作都会被系统处理从而反映在屏幕上而不用我们去手动地决定哪一个像素应该显示什么颜色。</p>
 <p>在<code>Canvas</code>背后则是一个<code>Bitmap</code>对象，我们的绘制实际上会反映在这个<code>Bitmap</code>上再交由系统来显示。如果我们需要自己创建一个<code>Canvas</code>，我们必须创建一个<code>Bitmap</code>对象作为<code>Canvas</code>的构造参数。例如：</p>
-<figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">Bitmap b = Bitmap.createBitmap(<span class="number">100</span>, <span class="number">100</span>, Bitmap.Config.ARGB_8888);</span><br><span class="line">Canvas c = <span class="keyword">new</span> Canvas(b);</span><br></pre></td></tr></table></figure>
+<figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line"><span class="type">Bitmap</span> <span class="variable">b</span> <span class="operator">=</span> Bitmap.createBitmap(<span class="number">100</span>, <span class="number">100</span>, Bitmap.Config.ARGB_8888);</span><br><span class="line"><span class="type">Canvas</span> <span class="variable">c</span> <span class="operator">=</span> <span class="keyword">new</span> <span class="title class_">Canvas</span>(b);</span><br></pre></td></tr></table></figure>
+
 <p>这样这个<code>Canvas</code>就会在指定的<code>Bitmap</code>上进行绘制，我们也可以通过<code>Canvas</code>的<code>drawBitmap()</code>方法来在指定的<code>Bitmap</code>上绘制。</p>
 <p>那么问题来了，<code>onDraw()</code>方法给我们提供的这个<code>Canvas</code>是从哪里来的，为什么我们对它的操作可以反映到屏幕上？下面这张图便于我们去了解这个过程：</p>
 <p><img src="/images/canvas_bitmap.jpg" alt="canvas_bitmap"></p>
@@ -356,18 +353,18 @@
 <p>另一种方式是继承于<code>View</code>，可以更为自由地订制各种行为。</p>
 <p><code>Canvas</code>中封装了非常多的方法，下面列举一部分：</p>
 <ul>
-<li>  [drawArc](<a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Canvas.html#drawArc">https://developer.android.com/reference/android/graphics/Canvas.html#drawArc</a>(float, float, float, float, float, float, boolean, android.graphics.Paint))(float left, float top, float right, float bottom, float startAngle, float sweepAngle, boolean useCenter, <a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Paint.html">Paint</a> paint)：绘制椭圆</li>
-<li>  [drawCircle](<a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Canvas.html#drawCircle">https://developer.android.com/reference/android/graphics/Canvas.html#drawCircle</a>(float, float, float, android.graphics.Paint))(float cx, float cy, float radius, <a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Paint.html">Paint</a> paint)：绘制圆形</li>
-<li>  <a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Canvas.html#drawColor(int)">drawColor</a>(int color)：对整个<code>Canvas</code>填充颜色</li>
-<li>  [drawLine](<a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Canvas.html#drawLine">https://developer.android.com/reference/android/graphics/Canvas.html#drawLine</a>(float, float, float, float, android.graphics.Paint))(float startX, float startY, float stopX, float stopY, <a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Paint.html">Paint</a> paint)：绘制直线</li>
-<li>  [drawLines](<a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Canvas.html#drawLines">https://developer.android.com/reference/android/graphics/Canvas.html#drawLines</a>(float[], int, int, android.graphics.Paint))(float[] pts, int offset, int count, <a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Paint.html">Paint</a> paint)：绘制一系列直线</li>
-<li>  [drawPicture](<a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Canvas.html#drawPicture">https://developer.android.com/reference/android/graphics/Canvas.html#drawPicture</a>(android.graphics.Picture, android.graphics.Rect))(<a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Picture.html">Picture</a> picture, <a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Rect.html">Rect</a> dst)：绘制一张图片</li>
-<li>  [drawPoint](<a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Canvas.html#drawPoint">https://developer.android.com/reference/android/graphics/Canvas.html#drawPoint</a>(float, float, android.graphics.Paint))(float x, float y, <a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Paint.html">Paint</a> paint)：绘制一个点</li>
-<li>  [drawPoints](<a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Canvas.html#drawPoints">https://developer.android.com/reference/android/graphics/Canvas.html#drawPoints</a>(float[], int, int, android.graphics.Paint))(float[] pts, int offset, int count, <a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Paint.html">Paint</a> paint)：绘制一系列点</li>
-<li>  [drawRect](<a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Canvas.html#drawRect">https://developer.android.com/reference/android/graphics/Canvas.html#drawRect</a>(float, float, float, float, android.graphics.Paint))(float left, float top, float right, float bottom, <a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Paint.html">Paint</a> paint)：绘制矩形</li>
-<li>  [drawRoundRect](<a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Canvas.html#drawRoundRect">https://developer.android.com/reference/android/graphics/Canvas.html#drawRoundRect</a>(android.graphics.RectF, float, float, android.graphics.Paint))(<a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/RectF.html">RectF</a> rect, float rx, float ry, <a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Paint.html">Paint</a> paint)：绘制圆角矩形</li>
-<li>  [drawText](<a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Canvas.html#drawText">https://developer.android.com/reference/android/graphics/Canvas.html#drawText</a>(java.lang.CharSequence, int, int, float, float, android.graphics.Paint))(<a target="_blank" rel="noopener" href="https://developer.android.com/reference/java/lang/CharSequence.html">CharSequence</a> text, int start, int end, float x, float y, <a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Paint.html">Paint</a> paint)：绘制文字</li>
-<li>  [drawTextOnPath](<a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Canvas.html#drawTextOnPath">https://developer.android.com/reference/android/graphics/Canvas.html#drawTextOnPath</a>(java.lang.String, android.graphics.Path, float, float, android.graphics.Paint))(<a target="_blank" rel="noopener" href="https://developer.android.com/reference/java/lang/String.html">String</a> text, <a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Path.html">Path</a> path, float hOffset, float vOffset, <a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Paint.html">Paint</a> paint)：沿路径绘制文字</li>
+<li><a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Canvas.html#drawArc" title="float, float, float, float, float, float, boolean, android.graphics.Paint">drawArc</a>(float left, float top, float right, float bottom, float startAngle, float sweepAngle, boolean useCenter, <a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Paint.html">Paint</a> paint)：绘制椭圆</li>
+<li><a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Canvas.html#drawCircle" title="float, float, float, android.graphics.Paint">drawCircle</a>(float cx, float cy, float radius, <a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Paint.html">Paint</a> paint)：绘制圆形</li>
+<li><a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Canvas.html#drawColor(int)">drawColor</a>(int color)：对整个<code>Canvas</code>填充颜色</li>
+<li><a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Canvas.html#drawLine" title="float, float, float, float, android.graphics.Paint">drawLine</a>(float startX, float startY, float stopX, float stopY, <a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Paint.html">Paint</a> paint)：绘制直线</li>
+<li><a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Canvas.html#drawLines" title="float[], int, int, android.graphics.Paint">drawLines</a>(float[] pts, int offset, int count, <a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Paint.html">Paint</a> paint)：绘制一系列直线</li>
+<li><a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Canvas.html#drawPicture" title="android.graphics.Picture, android.graphics.Rect">drawPicture</a>(<a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Picture.html">Picture</a> picture, <a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Rect.html">Rect</a> dst)：绘制一张图片</li>
+<li><a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Canvas.html#drawPoint" title="float, float, android.graphics.Paint">drawPoint</a>(float x, float y, <a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Paint.html">Paint</a> paint)：绘制一个点</li>
+<li><a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Canvas.html#drawPoints" title="float[], int, int, android.graphics.Paint">drawPoints</a>(float[] pts, int offset, int count, <a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Paint.html">Paint</a> paint)：绘制一系列点</li>
+<li><a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Canvas.html#drawRect" title="float, float, float, float, android.graphics.Paint">drawRect</a>(float left, float top, float right, float bottom, <a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Paint.html">Paint</a> paint)：绘制矩形</li>
+<li><a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Canvas.html#drawRoundRect" title="android.graphics.RectF, float, float, android.graphics.Paint">drawRoundRect</a>(<a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/RectF.html">RectF</a> rect, float rx, float ry, <a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Paint.html">Paint</a> paint)：绘制圆角矩形</li>
+<li><a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Canvas.html#drawText" title="java.lang.CharSequence, int, int, float, float, android.graphics.Paint">drawText</a>(<a target="_blank" rel="noopener" href="https://developer.android.com/reference/java/lang/CharSequence.html">CharSequence</a> text, int start, int end, float x, float y, <a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Paint.html">Paint</a> paint)：绘制文字</li>
+<li><a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Canvas.html#drawTextOnPath" title="java.lang.String, android.graphics.Path, float, float, android.graphics.Paint">drawTextOnPath</a>(<a target="_blank" rel="noopener" href="https://developer.android.com/reference/java/lang/String.html">String</a> text, <a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Path.html">Path</a> path, float hOffset, float vOffset, <a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Paint.html">Paint</a> paint)：沿路径绘制文字</li>
 </ul>
 <p>方法的详细信息在<a target="_blank" rel="noopener" href="https://developer.android.com/reference/android/graphics/Canvas.html">官方文档</a>中。</p>
 <p>我们注意到，许多绘制方法都需要一个<code>Paint</code>参数， 这个<code>Paint</code>可以理解为系统为我们抽象出的一支画笔，我们所绘制的图形都是用这支画笔绘制出来的，当然因此我们就可以对画笔设置颜色、粗细等属性，我们甚至可以用<code>setShader()</code>方法为这个<code>Paint</code>设置一个<code>Shader</code>，来实现各种特殊的动态效果，<code>Shader</code>的使用需要另起一篇博客来讲。</p>
@@ -380,7 +377,7 @@
 
     <footer class="post-footer">
           <div class="reward-container">
-  <div></div>
+  <div>请我一杯咖啡吧！</div>
   <button>
     赞赏
   </button>
@@ -409,7 +406,7 @@
       <a href="https://www.viseator.com/2017/03/12/android_view_onDraw_canvas/" title="Android View绘制（四）onDraw过程与Canvas Bitmap">https://www.viseator.com/2017/03/12/android_view_onDraw_canvas/</a>
   </li>
   <li class="post-copyright-license">
-    <strong>版权声明： </strong>本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh" rel="noopener" target="_blank"><i class="fab fa-fw fa-creative-commons"></i>BY-NC-SA</a> 许可协议。转载请注明出处！
+      <strong>版权声明： </strong>本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh" rel="noopener" target="_blank"><i class="fab fa-fw fa-creative-commons"></i>BY-NC-SA</a> 许可协议。转载请注明出处！
   </li>
 </ul>
 </div>
@@ -420,13 +417,15 @@
   <div class="social-list">
 
       <div class="social-item">
-        <a target="_blank" class="social-link" href="/images/wechat_channel.jpg">
-          <span class="icon">
-            <i class="fab fa-weixin"></i>
+          <span class="social-link">
+            <span class="icon">
+              <i class="fab fa-weixin"></i>
+            </span>
+
+            <span class="label">微信公众号</span>
           </span>
 
-          <span class="label">微信公众号</span>
-        </a>
+          <img class="social-item-img" src="/images/wechat_channel.jpg">
       </div>
   </div>
 </div>
@@ -441,12 +440,12 @@
           <div class="post-nav">
             <div class="post-nav-item">
                 <a href="/2017/03/12/android_view_onLayout/" rel="prev" title="Android View绘制（三）layout过程">
-                  <i class="fa fa-chevron-left"></i> Android View绘制（三）layout过程
+                  <i class="fa fa-angle-left"></i> Android View绘制（三）layout过程
                 </a>
             </div>
             <div class="post-nav-item">
                 <a href="/2017/03/25/resource_general/" rel="next" title="学习资源收集">
-                  学习资源收集 <i class="fa fa-chevron-right"></i>
+                  学习资源收集 <i class="fa fa-angle-right"></i>
                 </a>
             </div>
           </div>
@@ -466,15 +465,14 @@
   <footer class="footer">
     <div class="footer-inner">
 
-
-<div class="copyright">
-  &copy; 2016 – 
-  <span itemprop="copyrightYear">2022</span>
-  <span class="with-love">
-    <i class="fa fa-rocket"></i>
-  </span>
-  <span class="author" itemprop="copyrightHolder">viseator(吴迪)</span>
-</div>
+  <div class="copyright">
+    &copy; 2016 – 
+    <span itemprop="copyrightYear">2026</span>
+    <span class="with-love">
+      <i class="fa fa-rocket"></i>
+    </span>
+    <span class="author" itemprop="copyrightHolder">viseator(吴迪)</span>
+  </div>
   <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/mist/" rel="noopener" target="_blank">NexT.Mist</a> 强力驱动
   </div>
 
@@ -482,25 +480,20 @@
   </footer>
 
   
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js" integrity="sha256-XL2inqUJaslATFnHdJOi9GfQ60on8Wx1C2H8DYiN1xY=" crossorigin="anonymous"></script>
-<script src="/js/comments.js"></script><script src="/js/utils.js"></script><script src="/js/motion.js"></script><script src="/js/schemes/muse.js"></script><script src="/js/next-boot.js"></script>
+  <div class="toggle sidebar-toggle" role="button">
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+  </div>
+  <div class="back-to-top" role="button" aria-label="返回顶部">
+    <i class="fa fa-arrow-up fa-lg"></i>
+    <span>0%</span>
+  </div>
 
-  
-<script src="https://cdnjs.cloudflare.com/ajax/libs/algoliasearch/4.13.1/algoliasearch-lite.umd.js" integrity="sha256-g68T2rU86flpyzVWWCcZxWGWISTfOXVwEpZgyKOaZ1c=" crossorigin="anonymous"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/instantsearch.js/4.41.0/instantsearch.production.min.js" integrity="sha256-pcI4/FMJoWdUH2NCwYH6FZDY6z/UoWVAqsKjqTpcMx8=" crossorigin="anonymous"></script><script src="/js/third-party/search/algolia-search.js"></script>
-
-
-
-
-
-  
-
-
-  <script class="next-config" data-name="leancloud_visitors" type="application/json">{"enable":true,"app_id":"AAU0wN4LvPrxF8ldkUTOV1ly-gzGzoHsz","app_key":"shxNGHkps7WDMLyCkIKIKSSM","server_url":null,"security":false}</script>
-  <script src="/js/third-party/statistics/lean-analytics.js"></script>
-
-
-<script src="/js/third-party/comments/livere.js"></script>
+<noscript>
+  <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
+</noscript>
+<script src="/js/third-party/comments/livere.js?v=8.29.1" defer></script>
 
 </body>
 </html>

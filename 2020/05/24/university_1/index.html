@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width">
-<meta name="theme-color" content="#F5F5F5"><meta name="generator" content="Hexo 6.2.0">
-
+<meta name="theme-color" content="#F5F5F5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: dark)"><meta name="generator" content="Hexo 8.1.2">
 
   <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
@@ -12,14 +12,14 @@
   <link rel="mask-icon" href="/images/logo.svg" color="#F5F5F5">
   <link rel="manifest" href="/images/manifest.json">
 
-<link rel="stylesheet" href="/css/main.css">
+<link rel="stylesheet" href="/css/main.css?v=8.29.1">
 
-<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato:300,300italic,400,400italic,700,700italic%7CAladin:300,300italic,400,400italic,700,700italic%7CPT+Mono:300,300italic,400,400italic,700,700italic&display=swap&subset=latin,latin-ext">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Aladin:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=PT+Mono:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap&subset=latin,latin-ext">
 
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" integrity="sha256-DfWjNxDkM94fVBWx1H5BMMp0Zq7luBlV8QRcSES7s+0=" crossorigin="anonymous">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha256-4Lad8m4ZWW1Lgb9+sMVLYEfnIh7BjV1NQMEe79Pviks=" crossorigin="anonymous">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
 
-<script class="next-config" data-name="main" type="application/json">{"hostname":"www.viseator.com","root":"/","images":"/images","scheme":"Mist","darkmode":false,"version":"8.12.1","exturl":false,"sidebar":{"position":"right","display":"post","padding":18,"offset":12},"copycode":{"enable":true,"style":null},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":"livere","storage":true,"lazyload":false,"nav":null,"activeClass":"livere"},"stickytabs":false,"motion":{"enable":true,"async":false,"transition":{"post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"},"algolia":{"appID":"HYRROWXF5U","apiKey":"24035990f7a74ccf1ec2cf8d264b6207","indexName":"vir","hits":{"per_page":10}}}</script><script src="/js/config.js"></script>
+<script class="next-config" data-name="main" type="application/json">{"hostname":"www.viseator.com","root":"/","images":"/images","scheme":"Mist","darkmode":true,"version":"8.29.1","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":"livere","storage":true,"lazyload":false,"nav":null,"activeClass":"livere"},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"},"algolia":{"appID":"HYRROWXF5U","apiKey":"24035990f7a74ccf1ec2cf8d264b6207","indexName":"vir","hits":{"per_page":10}}}</script><script src="/js/config.js?v=8.29.1" defer></script>
 
     <meta name="description" content="写在前面首先原谅我用这样的标题来博得关注和点击，因为思前想后也只有我所拿到的Offer才最能在一定程度上代表能力，为我下面将要分享的内容作背书。 在最开始准备写这篇文章的时候只是想像往常那样放在我的博客上作为自己的回忆和总结，不太想去获得别人的关注；但另一个声音告诉我这些东西和之前的技术文章不太一样，这些经验和教训可能可以帮助到很多刚刚踏入校门的新人们，或多或少地产生一些价值。 既然决定了写这篇文">
 <meta property="og:type" content="article">
@@ -52,24 +52,43 @@
 <link rel="canonical" href="https://www.viseator.com/2020/05/24/university_1/">
 
 
-
 <script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-CN","comments":true,"permalink":"https://www.viseator.com/2020/05/24/university_1/","path":"2020/05/24/university_1/","title":"从开始到微信/支付宝/Airbnb/抖音Offer——我的大学客户端开发学习之路（一）开始——步入大学生活"}</script>
 
 <script class="next-config" data-name="calendar" type="application/json">""</script>
 <title>从开始到微信/支付宝/Airbnb/抖音Offer——我的大学客户端开发学习之路（一）开始——步入大学生活 | viseator's blog</title>
   
     <script async src="https://www.googletagmanager.com/gtag/js?id=UA-93455229-1"></script>
-  <script class="next-config" data-name="google_analytics" type="application/json">{"tracking_id":"UA-93455229-1","only_pageview":false}</script>
-  <script src="/js/third-party/analytics/google-analytics.js"></script>
+  <script class="next-config" data-name="google_analytics" type="application/json">{"tracking_id":"UA-93455229-1","only_pageview":false,"measure_protocol_api_secret":null}</script>
+  <script src="/js/third-party/analytics/google-analytics.js?v=8.29.1" defer></script>
 
-  <script src="/js/third-party/analytics/baidu-analytics.js"></script>
+  <script src="/js/third-party/analytics/baidu-analytics.js?v=8.29.1" defer></script>
   <script async src="https://hm.baidu.com/hm.js?825cced91f7243ff630582af2a1a81d7"></script>
 
 
 
 
+
+
+
+  
+<script src="/js/utils.js?v=8.29.1" defer></script><script src="/js/motion.js?v=8.29.1" defer></script><script src="/js/sidebar.js?v=8.29.1" defer></script><script src="/js/next-boot.js?v=8.29.1" defer></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/algoliasearch/5.57.0/lite/builds/browser.umd.js" integrity="sha256-NJrnXIMFVRGMM2IieD83YpTvsPPIFKKyj4K/MNyTRQU=" crossorigin="anonymous" defer></script><script src="/js/third-party/search/algolia-search.js?v=8.29.1" defer></script>
+
+
+
+
+
+
+
+  
+
+
+
+
+
   <noscript>
-    <link rel="stylesheet" href="/css/noscript.css">
+    <link rel="stylesheet" href="/css/noscript.css?v=8.29.1">
   </noscript>
 </head>
 
@@ -77,14 +96,10 @@
   <div class="headband"></div>
 
   <main class="main">
-    <header class="header" itemscope itemtype="http://schema.org/WPHeader">
-      <div class="header-inner"><div class="site-brand-container">
-  <div class="site-nav-toggle">
-    <div class="toggle" aria-label="切换导航栏" role="button">
-        <span class="toggle-line"></span>
-        <span class="toggle-line"></span>
-        <span class="toggle-line"></span>
-    </div>
+    <div class="column">
+      <header class="header" itemscope itemtype="http://schema.org/WPHeader"><div class="site-brand-container">
+  <div class="site-nav-search popup-trigger" aria-label="搜索" role="button">
+      <i class="fa fa-search fa-fw fa-lg"></i>
   </div>
 
   <div class="site-meta">
@@ -97,10 +112,8 @@
       <p class="site-subtitle" itemprop="description">吴迪的博客</p>
   </div>
 
-  <div class="site-nav-right">
-    <div class="toggle popup-trigger">
-        <i class="fa fa-search fa-fw fa-lg"></i>
-    </div>
+  <div class="site-nav-toggle" aria-label="切换导航栏" role="button">
+      <i class="fa fa-ellipsis fa-fw fa-lg"></i>
   </div>
 </div>
 
@@ -117,34 +130,33 @@
 
 
 
-  <div class="search-pop-overlay">
-    <div class="popup search-popup"><div class="search-header">
-  <span class="search-icon">
-    <i class="fa fa-search"></i>
-  </span>
-  <div class="search-input-container"></div>
-  <span class="popup-btn-close" role="button">
-    <i class="fa fa-times-circle"></i>
-  </span>
-</div>
-<div class="search-result-container">
-  <div class="algolia-stats"><hr></div>
-  <div class="algolia-hits"></div>
-  <div class="algolia-pagination"></div>
-</div>
-
+  
+  <template id="search-popup-template"><div class="search-pop-overlay">
+    <div class="popup search-popup">
+      <div class="search-header">
+        <span class="search-icon">
+          <i class="fa fa-search"></i>
+        </span>
+        <div class="search-input-container">
+          <input autocomplete="off" autocapitalize="off" maxlength="80"
+                placeholder="搜索..." spellcheck="false"
+                type="search" class="search-input">
+        </div>
+        <span class="popup-btn-close" role="button">
+          <i class="fa fa-times-circle"></i>
+        </span>
+      </div>
+      <div class="search-result-container">
+        <div class="search-result-icon">
+          <i class="fab fa-algolia fa-5x"></i>
+        </div>
+      </div>
     </div>
-  </div>
+  </div></template>
 
-</div>
+</header>
         
   
-  <div class="toggle sidebar-toggle" role="button">
-    <span class="toggle-line"></span>
-    <span class="toggle-line"></span>
-    <span class="toggle-line"></span>
-  </div>
-
   <aside class="sidebar">
 
     <div class="sidebar-inner sidebar-nav-active sidebar-toc-active">
@@ -165,13 +177,13 @@
         <!--/noindex-->
 
         <div class="site-overview-wrap sidebar-panel">
-          <div class="site-author site-overview-item animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
+          <div class="site-author animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
     <img class="site-author-image" itemprop="image" alt="viseator(吴迪)"
       src="/images/avatar.jpg">
   <p class="site-author-name" itemprop="name">viseator(吴迪)</p>
   <div class="site-description" itemprop="description">永远欣赏那些可以行我所不能行之事的人</div>
 </div>
-<div class="site-state-wrap site-overview-item animated">
+<div class="site-state-wrap animated">
   <nav class="site-state">
       <div class="site-state-item site-state-posts">
         <a href="/archives">
@@ -191,67 +203,57 @@
       </div>
   </nav>
 </div>
-  <div class="links-of-author site-overview-item animated">
+  <div class="links-of-author animated">
       <span class="links-of-author-item">
-        <a href="https://github.com/viseator" title="GitHub → https:&#x2F;&#x2F;github.com&#x2F;viseator" rel="noopener" target="_blank"><i class="fab fa-github fa-fw"></i>GitHub</a>
+        <a href="https://github.com/viseator" title="GitHub → https:&#x2F;&#x2F;github.com&#x2F;viseator" rel="noopener me" target="_blank"><i class="fab fa-github fa-fw"></i>GitHub</a>
       </span>
       <span class="links-of-author-item">
-        <a href="mailto:viseator@gmail.com" title="E-Mail → mailto:viseator@gmail.com" rel="noopener" target="_blank"><i class="fa fa-envelope fa-fw"></i>E-Mail</a>
+        <a href="mailto:viseator@gmail.com" title="E-Mail → mailto:viseator@gmail.com" rel="noopener me" target="_blank"><i class="fa fa-envelope fa-fw"></i>E-Mail</a>
       </span>
   </div>
-  <div class="cc-license site-overview-item animated" itemprop="license">
+  <div class="cc-license animated" itemprop="license">
     <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh" class="cc-opacity" rel="noopener" target="_blank"><img src="https://cdnjs.cloudflare.com/ajax/libs/creativecommons-vocabulary/2020.11.3/assets/license_badges/small/by_nc_sa.svg" alt="Creative Commons"></a>
-  </div>
-
-
-  <div class="links-of-blogroll site-overview-item animated">
-    <div class="links-of-blogroll-title"><i class="fa fa-link fa-fw"></i>
-      Links
-    </div>
-    <ul class="links-of-blogroll-list">
-        <li class="links-of-blogroll-item">
-          <a href="https://www.hustunique.com/" title="https:&#x2F;&#x2F;www.hustunique.com&#x2F;" rel="noopener" target="_blank">UniqueStudio</a>
-        </li>
-        <li class="links-of-blogroll-item">
-          <a href="http://blog.codedragon.tech/" title="http:&#x2F;&#x2F;blog.codedragon.tech&#x2F;" rel="noopener" target="_blank">BlackDragon</a>
-        </li>
-        <li class="links-of-blogroll-item">
-          <a href="http://imzhwk.com/" title="http:&#x2F;&#x2F;imzhwk.com&#x2F;" rel="noopener" target="_blank">imzhwk</a>
-        </li>
-        <li class="links-of-blogroll-item">
-          <a href="http://moe.petnakanojo.com/" title="http:&#x2F;&#x2F;moe.petnakanojo.com&#x2F;" rel="noopener" target="_blank">PetnaKanojo</a>
-        </li>
-        <li class="links-of-blogroll-item">
-          <a href="http://alexandertang.cn/" title="http:&#x2F;&#x2F;alexandertang.cn&#x2F;" rel="noopener" target="_blank">Alexander</a>
-        </li>
-        <li class="links-of-blogroll-item">
-          <a href="https://qzwlecr.github.io/" title="https:&#x2F;&#x2F;qzwlecr.github.io&#x2F;" rel="noopener" target="_blank">qzwlecr</a>
-        </li>
-        <li class="links-of-blogroll-item">
-          <a href="http://www.kurokoi.moe/" title="http:&#x2F;&#x2F;www.kurokoi.moe&#x2F;" rel="noopener" target="_blank">Kurokoi</a>
-        </li>
-    </ul>
   </div>
 
         </div>
       </div>
     </div>
-  </aside>
-  <div class="sidebar-dimmer"></div>
-
-
-    </header>
 
     
-  <div class="back-to-top" role="button" aria-label="返回顶部">
-    <i class="fa fa-arrow-up"></i>
-    <span>0%</span>
-  </div>
+    <div class="sidebar-inner sidebar-blogroll">
+      <div class="links-of-blogroll animated">
+        <div class="links-of-blogroll-title"><i class="fa fa-link fa-fw"></i>
+          链接
+        </div>
+        <ul class="links-of-blogroll-list">
+            <li class="links-of-blogroll-item">
+              <a href="https://www.hustunique.com/" title="https:&#x2F;&#x2F;www.hustunique.com&#x2F;" rel="noopener" target="_blank">UniqueStudio</a>
+            </li>
+            <li class="links-of-blogroll-item">
+              <a href="http://blog.codedragon.tech/" title="http:&#x2F;&#x2F;blog.codedragon.tech&#x2F;" rel="noopener" target="_blank">BlackDragon</a>
+            </li>
+            <li class="links-of-blogroll-item">
+              <a href="http://imzhwk.com/" title="http:&#x2F;&#x2F;imzhwk.com&#x2F;" rel="noopener" target="_blank">imzhwk</a>
+            </li>
+            <li class="links-of-blogroll-item">
+              <a href="http://moe.petnakanojo.com/" title="http:&#x2F;&#x2F;moe.petnakanojo.com&#x2F;" rel="noopener" target="_blank">PetnaKanojo</a>
+            </li>
+            <li class="links-of-blogroll-item">
+              <a href="http://alexandertang.cn/" title="http:&#x2F;&#x2F;alexandertang.cn&#x2F;" rel="noopener" target="_blank">Alexander</a>
+            </li>
+            <li class="links-of-blogroll-item">
+              <a href="https://qzwlecr.github.io/" title="https:&#x2F;&#x2F;qzwlecr.github.io&#x2F;" rel="noopener" target="_blank">qzwlecr</a>
+            </li>
+            <li class="links-of-blogroll-item">
+              <a href="http://www.kurokoi.moe/" title="http:&#x2F;&#x2F;www.kurokoi.moe&#x2F;" rel="noopener" target="_blank">Kurokoi</a>
+            </li>
+        </ul>
+      </div>
+    </div>
+  </aside>
 
-<noscript>
-  <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
-</noscript>
 
+    </div>
 
     <div class="main-inner post posts-expand">
 
@@ -277,7 +279,7 @@
     </span>
 
     <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
-      <meta itemprop="name" content="从开始到微信/支付宝/Airbnb/抖音Offer——我的大学客户端开发学习之路（一）开始——步入大学生活 | viseator's blog">
+      <meta itemprop="name" content="从开始到微信&#x2F;支付宝&#x2F;Airbnb&#x2F;抖音Offer——我的大学客户端开发学习之路（一）开始——步入大学生活 | viseator's blog">
       <meta itemprop="description" content="">
     </span>
       <header class="post-header">
@@ -313,13 +315,6 @@
     </span>
 
   
-    <span id="/2020/05/24/university_1/" class="post-meta-item leancloud_visitors" data-flag-title="从开始到微信/支付宝/Airbnb/抖音Offer——我的大学客户端开发学习之路（一）开始——步入大学生活" title="阅读次数">
-      <span class="post-meta-item-icon">
-        <i class="far fa-eye"></i>
-      </span>
-      <span class="post-meta-item-text">阅读次数：</span>
-      <span class="leancloud-visitors-count"></span>
-    </span>
 </div>
 
         </div>
@@ -328,11 +323,10 @@
     
     
     
-    <div class="post-body" itemprop="articleBody">
-        <h1 id="写在前面"><a href="#写在前面" class="headerlink" title="写在前面"></a>写在前面</h1><p>首先原谅我用这样的标题来博得关注和点击，因为思前想后也只有我所拿到的Offer才最能在一定程度上代表能力，为我下面将要分享的内容作背书。</p>
+    <div class="post-body" itemprop="articleBody"><h1 id="写在前面"><a href="#写在前面" class="headerlink" title="写在前面"></a>写在前面</h1><p>首先原谅我用这样的标题来博得关注和点击，因为思前想后也只有我所拿到的Offer才最能在一定程度上代表能力，为我下面将要分享的内容作背书。</p>
 <p>在最开始准备写这篇文章的时候只是想像往常那样放在我的博客上作为自己的回忆和总结，不太想去获得别人的关注；但另一个声音告诉我这些东西和之前的技术文章不太一样，这些经验和教训可能可以帮助到很多刚刚踏入校门的新人们，或多或少地产生一些价值。</p>
 <p>既然决定了写这篇文章是为了创造价值，那么只有分享出来，让更多感兴趣的人看到才能创造更多的价值，这就是此时此刻你能看到这篇文章的原因。</p>
-<a id="more"></a>
+<span id="more"></span>
 
 <hr>
 <p>由于文章的篇幅已经远超最初的预想，所以会拆成几篇分别在<strong>微信公众号VirMe</strong>发出（确实是公众号最适合创作与分享，还烦请关注），所有文章共用开头部分，特此说明。</p>
@@ -350,11 +344,12 @@
 <p>最后，本文表达的内容都是一些自己的看法，也<strong>仅代表个人的观点</strong>，受文笔和经验所限，表达不当之处敬请包涵，也恳请经验更加丰富的前辈多多指正。</p>
 <h1 id="正文"><a href="#正文" class="headerlink" title="正文"></a>正文</h1><p>大学四年的经历很长，总归不是三言两语就能表达清楚的，每个人所处的阶段不同可能感兴趣的内容也不同，为了保证阅读体验，会主要分为三篇文章（非通用内容和一些书籍推荐等会后面另行发出）：</p>
 <ul>
-<li><p>对刚进入大学、想要在未来从事开发工作的大一大二新生的一些建议:</p>
-<p><a href="https://www.viseator.com/2020/05/24/university_1/">从开始到微信/支付宝/Airbnb/抖音Offer——我的大学客户端开发学习之路（一）开始——步入大学生活</a></p>
-</li>
+<li>对刚进入大学、想要在未来从事开发工作的大一大二新生的一些建议:</li>
+</ul>
+<p> <a href="https://www.viseator.com/2020/05/24/university_1/">从开始到微信&#x2F;支付宝&#x2F;Airbnb&#x2F;抖音Offer——我的大学客户端开发学习之路（一）开始——步入大学生活</a></p>
+<ul>
 <li><p>如何在大学阶段学习计算机并获得快速的技术成长</p>
-<p><a href="https://www.viseator.com/2020/07/25/university_2/">从开始到微信/支付宝/Airbnb/抖音Offer——我的大学客户端开发学习之路（二）过程——技术学习与个人成长</a></p>
+<p><a href="https://www.viseator.com/2020/07/25/university_2/">从开始到微信&#x2F;支付宝&#x2F;Airbnb&#x2F;抖音Offer——我的大学客户端开发学习之路（二）过程——技术学习与个人成长</a></p>
 </li>
 <li><p>关于实习；如何准备面试、在面试中展现自己以及最终的选择</p>
 </li>
@@ -381,16 +376,16 @@
 <h3 id="科班与非科班"><a href="#科班与非科班" class="headerlink" title="科班与非科班"></a>科班与非科班</h3><p>在接触到的很多想加入团队或是想应聘头条或是腾讯的同学中，有不少不是计算机专业的，也就是所谓的非科班，他们常问的一个问题是，非科班的身份会不会对找工作有很大的影响？其实这个问题和另一个热门问题很相似：如何看待培训班培养出来的程序员。</p>
 <p><img src="/images/uni/1_3.png"></p>
 <p>在我看来，科班或者非科班就像985、211一样，都是一个人身上的tag，它们常被人用作评判一个人的标准之一，在没有其他任何可以参考的信息时，这些tag就成了衡量个人水平的唯一标准。但计算机的情况并非如此，在评判一个人能否胜任工作岗位时，这些tag的影响力远不如实实在在的实习经验和项目经验，这些项目往往能体现一个人的真实能力，而技术面试可以很容易判断作假的经历与项目。但在技术面试中，还有更重要的一部分，也是科班与非科班最容易体现出的区别。</p>
-<p>前面说过，基础知识的积累决定了后续知识的学习能力，而科班则提供了从底层开始向上扩展的课程体系（虽然不尽完善与及时），但培训班和一些非科班同学则将重点放在了最上层和浅显的知识学习，也就是工作中直接接触，可以直接创造价值的那部分。因为在有限的时间内，对于这些知识的快速学习是最有助于看到成效和容易被接受的。把这部分知识学好了，能不能干活呢？或许可以，但是很少有没有系统的计算机知识的人可以深入到问题的背后探究其本质，这也是我们常自嘲“面向StackOverFlow/Github编程”和“Copy&amp;Paste工程师”真正所指的那批人。急功近利的后果是程序运作基本原理知识的缺失、是分析与解决根源问题的能力的缺失、是分析与设计复杂系统的潜力的缺失等等，最重要的是失去了底层能力的积累也就失去了进一步深入学习的基本能力，导致在技术道路上的停滞不前。</p>
+<p>前面说过，基础知识的积累决定了后续知识的学习能力，而科班则提供了从底层开始向上扩展的课程体系（虽然不尽完善与及时），但培训班和一些非科班同学则将重点放在了最上层和浅显的知识学习，也就是工作中直接接触，可以直接创造价值的那部分。因为在有限的时间内，对于这些知识的快速学习是最有助于看到成效和容易被接受的。把这部分知识学好了，能不能干活呢？或许可以，但是很少有没有系统的计算机知识的人可以深入到问题的背后探究其本质，这也是我们常自嘲“面向StackOverFlow&#x2F;Github编程”和“Copy&amp;Paste工程师”真正所指的那批人。急功近利的后果是程序运作基本原理知识的缺失、是分析与解决根源问题的能力的缺失、是分析与设计复杂系统的潜力的缺失等等，最重要的是失去了底层能力的积累也就失去了进一步深入学习的基本能力，导致在技术道路上的停滞不前。</p>
 <img src="/images/uni/1_4.png" width="60%" height="60%"/>
 <img src="/images/uni/1_5.png" width="60%" height="60%"/>
 
 <p>任何有过比较深入的编程经验的程序员都深知基础知识对于从业者的重要性，它在一定程度上代表了一个程序员的潜力与未来，这是为什么各个大厂的招聘要求与面试中都有着对基础知识的考察，非科班同学比较容易缺失的这点就成了就业中的劣势，也造成了一部分公司与面试官的成见。那么非科班的同学是不是就一定没机会与科班同学竞争了呢？绝对不是，但往往需要付出更多。除了需要自学与科班同学相同的基础知识之外，为了顺利毕业也要同时保证本学科的课程可以顺利过关，同时没有合理的安排、教师的指导与考试的束缚，非科班的同学需要更强的自驱力来克服上述的这些困难。</p>
 <p>不过，我所认识的非科班的同学（也大都是团队的）最后体现出的能力与结果却都远远强于科班的大部分同学。微信同组有高我一届的船海学院学长大三暑假去了腾讯IEG的游戏引擎组实习，秋招又通过四轮面试加入了微信团队；和我大二一起拿到深圳头条实习Offer的同学是电信学院的；团队同组的机械学院同学大三加入了武汉头条，还从Android开发转到了iOS开发……这样的例子数不胜数，甚至我这届的团队队长也是所谓非科班的。我想，正如上一节所说的那样，也正是非科班的身份和强大的兴趣支持他们不断地付出更多的努力，最终走上了自己想要的路。</p>
-<h3 id="路线选择（工作-读研-出国）"><a href="#路线选择（工作-读研-出国）" class="headerlink" title="路线选择（工作/读研/出国）"></a>路线选择（工作/读研/出国）</h3><p>本科的同学都会面临这样的问题，在四年本科结束以后，该做什么？这个问题对于计算机专业的同学，可能更加困难。相对于其他专业，计算机同学工作和出国的比例会更高一些，以华科为例，每年计院+软院选择工作、读研和出国的毕业生比例大概为5:3:2。在这里不过多分析各个方向的优劣，每个人的情况不同，也没有任何一个方向会比其他两个有明显的优势，每个人的选择都需要结合自身的情况做出选择，也需要为自己的选择负责，因为每个选择都意味着得与失，每个人想要的生活不同，参考别人的选择并无多大意义，更加值得参考的是选择背后的逻辑。</p>
+<h3 id="路线选择（工作-读研-出国）"><a href="#路线选择（工作-读研-出国）" class="headerlink" title="路线选择（工作&#x2F;读研&#x2F;出国）"></a>路线选择（工作&#x2F;读研&#x2F;出国）</h3><p>本科的同学都会面临这样的问题，在四年本科结束以后，该做什么？这个问题对于计算机专业的同学，可能更加困难。相对于其他专业，计算机同学工作和出国的比例会更高一些，以华科为例，每年计院+软院选择工作、读研和出国的毕业生比例大概为5:3:2。在这里不过多分析各个方向的优劣，每个人的情况不同，也没有任何一个方向会比其他两个有明显的优势，每个人的选择都需要结合自身的情况做出选择，也需要为自己的选择负责，因为每个选择都意味着得与失，每个人想要的生活不同，参考别人的选择并无多大意义，更加值得参考的是选择背后的逻辑。</p>
 <p>例如，对于对移动客户端、前端Web这些偏工程类的方向感兴趣的同学，毕业直接工作两年带来的经验和薪资收益<strong>通常</strong>会优于读研所带来的收益；对图形学、人工智能等科研性质浓厚的方向感兴趣或是想毕业后从教的同学读研几乎是必须的选择。</p>
 <p>在这里想说的重点不是如何选择，<strong>而是要尽早作出选择</strong>。不同的选择努力的方向在很大程度上并不相通，读研的同学需要保证到课率、高质量完成作业和刷题备考以保证绩点可以排在年级前列；出国的同学需要提升语言能力以及科研经历；工作的同学则需要深入学习一个方向的技术、丰富自己的项目与实习经历。</p>
-<p>因为时间是有限的，极少的人可以做到同时兼顾课内成绩在年级前列的同时深入学习一个方向的知识并有着丰富的项目/比赛经验，更不用说长时间的在外实习（当然我也认识几位传说级的学长做到了这些）。假设花费同样的精力可以在两个方向上做到90分+90分或是60分+120分，但当真正毕业走向一条道路时，120分所带来的收益会远超于90分。</p>
+<p>因为时间是有限的，极少的人可以做到同时兼顾课内成绩在年级前列的同时深入学习一个方向的知识并有着丰富的项目&#x2F;比赛经验，更不用说长时间的在外实习（当然我也认识几位传说级的学长做到了这些）。假设花费同样的精力可以在两个方向上做到90分+90分或是60分+120分，但当真正毕业走向一条道路时，120分所带来的收益会远超于90分。</p>
 <p>非常现实的例子是，如果选择读研，花费大量时间完成的项目不会比提升成绩排名更有利于申请学校；反之，如果毕业时选择的是工作，那么加权平均成绩是90分或是60分不会有任何区别，但达到90分花费的精力会是60分的数倍（这里决不是说课内成绩无关紧要，后续文章再谈），把时间用在实习或是做项目上会更有利于找到一份好的工作。</p>
 <p><strong>尽早地</strong>做出选择，意味着往后的大部分时间分配将会更有目的性，也避免了无谓的迷茫与焦虑，总的来说，就是<strong>专注地做一件事情，并把这件事情做到极致</strong>。</p>
 <p>以我为例，因为比较厌倦应试，也没有出国的经济条件，所以几乎是在刚进入大学时就决定了毕业就工作这条路，所以大学的绝大多数时间都花在了基础知识和Android开发上，也正是由于非常专注与大量的时间投入，才能在大二找到一份难得的实习工作，慢慢走向正轨。当然，也付出了相应的代价，我的很多学校课程都是低分飘过（专业课例外，几乎都是85以上），所幸没有挂过科（这很重要），但这还是意味着我已经没有了任何退路：无法保研、考研，只有工作这唯一的路。</p>
@@ -415,7 +410,7 @@
 <p>这样的结果其实在大家的认知与观念扭转过来之前是必然的。</p>
 <p>算法岗的需求量相对于工程岗本来就相对较少，在加之近几年的移动互联网崛起，算法岗的需求没有增加多少，但工程岗尤其是客户端的需求却是猛增了好几倍。但大学中的大部分学生还是处于“把算法学好就肯定能找到好工作”的认知中，加之还有一部分学生因为没有一门深入的方向，就业时只能硬着头皮投递算法岗。</p>
 <p>确实，算法能力的确是一名合格的程序员必不可少的基础能力，也是各大公司各大岗位面试时必定考察的内容，甚至Google、微软这样的外企只考察候选人的算法能力。但是，Google招聘的目标就是所有学生中的顶尖水平，在所有的通用能力中只有算法是适合在面试中进行考察并且很容易有区分度（Google的算法题较难）。通常，能在算法的学习上达到顶尖水平的学生在其他方向的潜力也是极大的。但对于工程岗日常开发，并不会涉及到非常复杂的算法，面试中考察的算法难度也相对较低，主要目的是考察基本的编码能力和编码风格、候选人准备的充分程度、逻辑思维能力以及思考的全面性，这些能力一部分是之前的积累，另一部分通过一段时间的练习完全可以达标（如何准备工程岗算法面试在后续文章再谈）。</p>
-<p>在薪酬方面，确实在以往头部的算法岗会比工程岗高上一些，但可以在算法岗的激烈竞争中拿下头部Offer的人相对于工程岗来说是凤毛麟角，而在当今供需关系不平衡的背景下，算法岗薪资的优势已经近乎不复存在，很多公司已经开始不区分这两个岗位的薪资。在相对小很多的竞争中，工程岗通过努力拿到SP/SSP Offer从而在薪资上领先普通算法岗Offer的机会大很多，而各大公司对于工程岗头部人才的争抢程度远超想象。</p>
+<p>在薪酬方面，确实在以往头部的算法岗会比工程岗高上一些，但可以在算法岗的激烈竞争中拿下头部Offer的人相对于工程岗来说是凤毛麟角，而在当今供需关系不平衡的背景下，算法岗薪资的优势已经近乎不复存在，很多公司已经开始不区分这两个岗位的薪资。在相对小很多的竞争中，工程岗通过努力拿到SP&#x2F;SSP Offer从而在薪资上领先普通算法岗Offer的机会大很多，而各大公司对于工程岗头部人才的争抢程度远超想象。</p>
 <h4 id="所谓“天花板”"><a href="#所谓“天花板”" class="headerlink" title="所谓“天花板”"></a>所谓“天花板”</h4><p>盲目选择的另一原因是听从了各种例如“前端工作太低级，后端开发才有深度”、“客户端开发就是天天画界面，不如做后端还能成为架构师”、“XXX没前途，几年就到天花板了，没竞争力”的言论，甚至很多工作几年的所谓前辈也会劝在校学生去做他们认为“有前途、天花板高”的方向，我大二在头条实习的时候同事就曾对我说过：“你条件这么好，做客户端可惜了，趁早转个后端吧”。</p>
 <p>觉得偏应用、偏前台的岗位技术难度不大、没有发展空间，进而在不深入了解的情况下盲目选择后端方向，这是工程岗中客户端、前端尤其稀缺的原因。<strong>这样的认知对于刚进入大学的新人来说是非常不利的。</strong></p>
 <p>前面说过，在大学四年内不太可能从零开始到完全掌握一个技术方向，所谓的“天花板”也只是一部分人在技术能力上停滞不前时的借口。更何况在大学中学习一个技术方向很多情况下<strong>只是系统地学习计算机基础知识的切入点</strong>。</p>
@@ -437,7 +432,7 @@
 <p><img src="/images/uni/1_9.png"><br><img src="/images/uni/1_10.png"></p>
 <p>团队因兴趣而起，由一批志同道合的学生创立，联创二字就意为“联众人之志，创非凡之事”。团队成员曾在微软创新杯中多次取得名次；在2016世界大学生超算大赛获得全球第一名；举办了国内第一个面向大学生的Unique Hack-Day（编程马拉松）并延续六届。</p>
 <p><img src="/images/uni/1_11.png"></p>
-<p>目前团队内部按照兴趣分为了Android/iOS/Web/Game/AI/Design/PM/Lab八个组，在每年进行两次主要的招新和一次夏令营招新，招新会设置一轮笔试、一轮组内面试、一轮熬夜测试和最后的群体面试，比较有特色的是熬夜测试，新人会被要求在一个晚上的时间内（21点-次日7点）完成各组的编程题目，可以查阅任何资料，目的是考查热情和短时间内的学习能力。经过层层面试筛选出来的新人还需要经历一个学期的实习期，需要完成布置的项目任务。</p>
+<p>目前团队内部按照兴趣分为了Android&#x2F;iOS&#x2F;Web&#x2F;Game&#x2F;AI&#x2F;Design&#x2F;PM&#x2F;Lab八个组，在每年进行两次主要的招新和一次夏令营招新，招新会设置一轮笔试、一轮组内面试、一轮熬夜测试和最后的群体面试，比较有特色的是熬夜测试，新人会被要求在一个晚上的时间内（21点-次日7点）完成各组的编程题目，可以查阅任何资料，目的是考查热情和短时间内的学习能力。经过层层面试筛选出来的新人还需要经历一个学期的实习期，需要完成布置的项目任务。</p>
 <p>这样的经历是非常难忘，我至今还记得那晚是我第一次为了一个目标如此投入，为了完成那六道题目忘记了时间的流逝和身体的困倦，大概也是从那时候开始明白全身心的投入可以完成怎样之前不曾想象的事情。</p>
 <p>这一套严格的招新标准已经在团队实行了多年，本着宁缺毋滥的原则，目的是为了筛选出真正对计算机有学习热情，并且有不错的学习能力的同学。事实上每年能加入团队的新人每组都在个位数，甚至经常会出现一个不招的情况。</p>
 <p>事实证明这样的招新标准带来的是团队内部较好的氛围和真正志同道合、可以共同进步的队友们，也就是满足文章前几节所说的：有自驱力、热情、并且明白自己想要什么的人。</p>
@@ -456,8 +451,8 @@
 <p><strong>如果以上的内容对你有所帮助，欢迎你把它分享给更多人，谢谢！</strong></p>
 <p>如果有任何想法、疑问、意见或是建议，欢迎关注公众号VirMe留言交流。</p>
 <p><img src="/images/wechat_channel.jpg"></p>
-<p><a href="https://www.viseator.com/2020/05/24/university_1/">从开始到微信/支付宝/Airbnb/抖音Offer——我的大学客户端开发学习之路（一）开始——步入大学生活</a></p>
-<p><a href="https://www.viseator.com/2020/07/25/university_2/">从开始到微信/支付宝/Airbnb/抖音Offer——我的大学客户端开发学习之路（二）过程——技术学习与个人成长</a></p>
+<p><a href="https://www.viseator.com/2020/05/24/university_1/">从开始到微信&#x2F;支付宝&#x2F;Airbnb&#x2F;抖音Offer——我的大学客户端开发学习之路（一）开始——步入大学生活</a></p>
+<p><a href="https://www.viseator.com/2020/07/25/university_2/">从开始到微信&#x2F;支付宝&#x2F;Airbnb&#x2F;抖音Offer——我的大学客户端开发学习之路（二）过程——技术学习与个人成长</a></p>
 
     </div>
 
@@ -467,7 +462,7 @@
 
     <footer class="post-footer">
           <div class="reward-container">
-  <div></div>
+  <div>请我一杯咖啡吧！</div>
   <button>
     赞赏
   </button>
@@ -496,7 +491,7 @@
       <a href="https://www.viseator.com/2020/05/24/university_1/" title="从开始到微信&#x2F;支付宝&#x2F;Airbnb&#x2F;抖音Offer——我的大学客户端开发学习之路（一）开始——步入大学生活">https://www.viseator.com/2020/05/24/university_1/</a>
   </li>
   <li class="post-copyright-license">
-    <strong>版权声明： </strong>本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh" rel="noopener" target="_blank"><i class="fab fa-fw fa-creative-commons"></i>BY-NC-SA</a> 许可协议。转载请注明出处！
+      <strong>版权声明： </strong>本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh" rel="noopener" target="_blank"><i class="fab fa-fw fa-creative-commons"></i>BY-NC-SA</a> 许可协议。转载请注明出处！
   </li>
 </ul>
 </div>
@@ -507,13 +502,15 @@
   <div class="social-list">
 
       <div class="social-item">
-        <a target="_blank" class="social-link" href="/images/wechat_channel.jpg">
-          <span class="icon">
-            <i class="fab fa-weixin"></i>
+          <span class="social-link">
+            <span class="icon">
+              <i class="fab fa-weixin"></i>
+            </span>
+
+            <span class="label">微信公众号</span>
           </span>
 
-          <span class="label">微信公众号</span>
-        </a>
+          <img class="social-item-img" src="/images/wechat_channel.jpg">
       </div>
   </div>
 </div>
@@ -527,12 +524,12 @@
           <div class="post-nav">
             <div class="post-nav-item">
                 <a href="/2018/09/07/android_JSBridge/" rel="prev" title="Android JSBridge原理与实现">
-                  <i class="fa fa-chevron-left"></i> Android JSBridge原理与实现
+                  <i class="fa fa-angle-left"></i> Android JSBridge原理与实现
                 </a>
             </div>
             <div class="post-nav-item">
-                <a href="/2020/07/25/university_2/" rel="next" title="从开始到微信/支付宝/Airbnb/抖音Offer——我的大学客户端开发学习之路（二）过程——技术学习与个人成长">
-                  从开始到微信/支付宝/Airbnb/抖音Offer——我的大学客户端开发学习之路（二）过程——技术学习与个人成长 <i class="fa fa-chevron-right"></i>
+                <a href="/2020/07/25/university_2/" rel="next" title="从开始到微信&#x2F;支付宝&#x2F;Airbnb&#x2F;抖音Offer——我的大学客户端开发学习之路（二）过程——技术学习与个人成长">
+                  从开始到微信/支付宝/Airbnb/抖音Offer——我的大学客户端开发学习之路（二）过程——技术学习与个人成长 <i class="fa fa-angle-right"></i>
                 </a>
             </div>
           </div>
@@ -552,15 +549,14 @@
   <footer class="footer">
     <div class="footer-inner">
 
-
-<div class="copyright">
-  &copy; 2016 – 
-  <span itemprop="copyrightYear">2022</span>
-  <span class="with-love">
-    <i class="fa fa-rocket"></i>
-  </span>
-  <span class="author" itemprop="copyrightHolder">viseator(吴迪)</span>
-</div>
+  <div class="copyright">
+    &copy; 2016 – 
+    <span itemprop="copyrightYear">2026</span>
+    <span class="with-love">
+      <i class="fa fa-rocket"></i>
+    </span>
+    <span class="author" itemprop="copyrightHolder">viseator(吴迪)</span>
+  </div>
   <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/mist/" rel="noopener" target="_blank">NexT.Mist</a> 强力驱动
   </div>
 
@@ -568,25 +564,20 @@
   </footer>
 
   
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js" integrity="sha256-XL2inqUJaslATFnHdJOi9GfQ60on8Wx1C2H8DYiN1xY=" crossorigin="anonymous"></script>
-<script src="/js/comments.js"></script><script src="/js/utils.js"></script><script src="/js/motion.js"></script><script src="/js/schemes/muse.js"></script><script src="/js/next-boot.js"></script>
+  <div class="toggle sidebar-toggle" role="button">
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+  </div>
+  <div class="back-to-top" role="button" aria-label="返回顶部">
+    <i class="fa fa-arrow-up fa-lg"></i>
+    <span>0%</span>
+  </div>
 
-  
-<script src="https://cdnjs.cloudflare.com/ajax/libs/algoliasearch/4.13.1/algoliasearch-lite.umd.js" integrity="sha256-g68T2rU86flpyzVWWCcZxWGWISTfOXVwEpZgyKOaZ1c=" crossorigin="anonymous"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/instantsearch.js/4.41.0/instantsearch.production.min.js" integrity="sha256-pcI4/FMJoWdUH2NCwYH6FZDY6z/UoWVAqsKjqTpcMx8=" crossorigin="anonymous"></script><script src="/js/third-party/search/algolia-search.js"></script>
-
-
-
-
-
-  
-
-
-  <script class="next-config" data-name="leancloud_visitors" type="application/json">{"enable":true,"app_id":"AAU0wN4LvPrxF8ldkUTOV1ly-gzGzoHsz","app_key":"shxNGHkps7WDMLyCkIKIKSSM","server_url":null,"security":false}</script>
-  <script src="/js/third-party/statistics/lean-analytics.js"></script>
-
-
-<script src="/js/third-party/comments/livere.js"></script>
+<noscript>
+  <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
+</noscript>
+<script src="/js/third-party/comments/livere.js?v=8.29.1" defer></script>
 
 </body>
 </html>

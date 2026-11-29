@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width">
-<meta name="theme-color" content="#F5F5F5"><meta name="generator" content="Hexo 6.2.0">
-
+<meta name="theme-color" content="#F5F5F5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: dark)"><meta name="generator" content="Hexo 8.1.2">
 
   <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
@@ -12,14 +12,14 @@
   <link rel="mask-icon" href="/images/logo.svg" color="#F5F5F5">
   <link rel="manifest" href="/images/manifest.json">
 
-<link rel="stylesheet" href="/css/main.css">
+<link rel="stylesheet" href="/css/main.css?v=8.29.1">
 
-<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato:300,300italic,400,400italic,700,700italic%7CAladin:300,300italic,400,400italic,700,700italic%7CPT+Mono:300,300italic,400,400italic,700,700italic&display=swap&subset=latin,latin-ext">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Aladin:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=PT+Mono:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap&subset=latin,latin-ext">
 
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" integrity="sha256-DfWjNxDkM94fVBWx1H5BMMp0Zq7luBlV8QRcSES7s+0=" crossorigin="anonymous">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha256-4Lad8m4ZWW1Lgb9+sMVLYEfnIh7BjV1NQMEe79Pviks=" crossorigin="anonymous">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
 
-<script class="next-config" data-name="main" type="application/json">{"hostname":"www.viseator.com","root":"/","images":"/images","scheme":"Mist","darkmode":false,"version":"8.12.1","exturl":false,"sidebar":{"position":"right","display":"post","padding":18,"offset":12},"copycode":{"enable":true,"style":null},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":"livere","storage":true,"lazyload":false,"nav":null,"activeClass":"livere"},"stickytabs":false,"motion":{"enable":true,"async":false,"transition":{"post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"},"algolia":{"appID":"HYRROWXF5U","apiKey":"24035990f7a74ccf1ec2cf8d264b6207","indexName":"vir","hits":{"per_page":10}}}</script><script src="/js/config.js"></script>
+<script class="next-config" data-name="main" type="application/json">{"hostname":"www.viseator.com","root":"/","images":"/images","scheme":"Mist","darkmode":true,"version":"8.29.1","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":"livere","storage":true,"lazyload":false,"nav":null,"activeClass":"livere"},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"},"algolia":{"appID":"HYRROWXF5U","apiKey":"24035990f7a74ccf1ec2cf8d264b6207","indexName":"vir","hits":{"per_page":10}}}</script><script src="/js/config.js?v=8.29.1" defer></script>
 
     <meta name="description" content="写在前面首先原谅我用这样的标题来博得关注和点击，因为思前想后也只有我所拿到的Offer才最能在一定程度上代表能力，为我下面将要分享的内容作背书。 在最开始准备写这篇文章的时候只是想像往常那样放在我的博客上作为自己的回忆和总结，不太想去获得别人的关注；但另一个声音告诉我这些东西和之前的技术文章不太一样，这些经验和教训可能可以帮助到很多刚刚踏入校门的新人们，或多或少地产生一些价值。 既然决定了写这篇文">
 <meta property="og:type" content="article">
@@ -47,24 +47,43 @@
 <link rel="canonical" href="https://www.viseator.com/2020/07/25/university_2/">
 
 
-
 <script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-CN","comments":true,"permalink":"https://www.viseator.com/2020/07/25/university_2/","path":"2020/07/25/university_2/","title":"从开始到微信/支付宝/Airbnb/抖音Offer——我的大学客户端开发学习之路（二）过程——技术学习与个人成长"}</script>
 
 <script class="next-config" data-name="calendar" type="application/json">""</script>
 <title>从开始到微信/支付宝/Airbnb/抖音Offer——我的大学客户端开发学习之路（二）过程——技术学习与个人成长 | viseator's blog</title>
   
     <script async src="https://www.googletagmanager.com/gtag/js?id=UA-93455229-1"></script>
-  <script class="next-config" data-name="google_analytics" type="application/json">{"tracking_id":"UA-93455229-1","only_pageview":false}</script>
-  <script src="/js/third-party/analytics/google-analytics.js"></script>
+  <script class="next-config" data-name="google_analytics" type="application/json">{"tracking_id":"UA-93455229-1","only_pageview":false,"measure_protocol_api_secret":null}</script>
+  <script src="/js/third-party/analytics/google-analytics.js?v=8.29.1" defer></script>
 
-  <script src="/js/third-party/analytics/baidu-analytics.js"></script>
+  <script src="/js/third-party/analytics/baidu-analytics.js?v=8.29.1" defer></script>
   <script async src="https://hm.baidu.com/hm.js?825cced91f7243ff630582af2a1a81d7"></script>
 
 
 
 
+
+
+
+  
+<script src="/js/utils.js?v=8.29.1" defer></script><script src="/js/motion.js?v=8.29.1" defer></script><script src="/js/sidebar.js?v=8.29.1" defer></script><script src="/js/next-boot.js?v=8.29.1" defer></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/algoliasearch/5.57.0/lite/builds/browser.umd.js" integrity="sha256-NJrnXIMFVRGMM2IieD83YpTvsPPIFKKyj4K/MNyTRQU=" crossorigin="anonymous" defer></script><script src="/js/third-party/search/algolia-search.js?v=8.29.1" defer></script>
+
+
+
+
+
+
+
+  
+
+
+
+
+
   <noscript>
-    <link rel="stylesheet" href="/css/noscript.css">
+    <link rel="stylesheet" href="/css/noscript.css?v=8.29.1">
   </noscript>
 </head>
 
@@ -72,14 +91,10 @@
   <div class="headband"></div>
 
   <main class="main">
-    <header class="header" itemscope itemtype="http://schema.org/WPHeader">
-      <div class="header-inner"><div class="site-brand-container">
-  <div class="site-nav-toggle">
-    <div class="toggle" aria-label="切换导航栏" role="button">
-        <span class="toggle-line"></span>
-        <span class="toggle-line"></span>
-        <span class="toggle-line"></span>
-    </div>
+    <div class="column">
+      <header class="header" itemscope itemtype="http://schema.org/WPHeader"><div class="site-brand-container">
+  <div class="site-nav-search popup-trigger" aria-label="搜索" role="button">
+      <i class="fa fa-search fa-fw fa-lg"></i>
   </div>
 
   <div class="site-meta">
@@ -92,10 +107,8 @@
       <p class="site-subtitle" itemprop="description">吴迪的博客</p>
   </div>
 
-  <div class="site-nav-right">
-    <div class="toggle popup-trigger">
-        <i class="fa fa-search fa-fw fa-lg"></i>
-    </div>
+  <div class="site-nav-toggle" aria-label="切换导航栏" role="button">
+      <i class="fa fa-ellipsis fa-fw fa-lg"></i>
   </div>
 </div>
 
@@ -112,34 +125,33 @@
 
 
 
-  <div class="search-pop-overlay">
-    <div class="popup search-popup"><div class="search-header">
-  <span class="search-icon">
-    <i class="fa fa-search"></i>
-  </span>
-  <div class="search-input-container"></div>
-  <span class="popup-btn-close" role="button">
-    <i class="fa fa-times-circle"></i>
-  </span>
-</div>
-<div class="search-result-container">
-  <div class="algolia-stats"><hr></div>
-  <div class="algolia-hits"></div>
-  <div class="algolia-pagination"></div>
-</div>
-
+  
+  <template id="search-popup-template"><div class="search-pop-overlay">
+    <div class="popup search-popup">
+      <div class="search-header">
+        <span class="search-icon">
+          <i class="fa fa-search"></i>
+        </span>
+        <div class="search-input-container">
+          <input autocomplete="off" autocapitalize="off" maxlength="80"
+                placeholder="搜索..." spellcheck="false"
+                type="search" class="search-input">
+        </div>
+        <span class="popup-btn-close" role="button">
+          <i class="fa fa-times-circle"></i>
+        </span>
+      </div>
+      <div class="search-result-container">
+        <div class="search-result-icon">
+          <i class="fab fa-algolia fa-5x"></i>
+        </div>
+      </div>
     </div>
-  </div>
+  </div></template>
 
-</div>
+</header>
         
   
-  <div class="toggle sidebar-toggle" role="button">
-    <span class="toggle-line"></span>
-    <span class="toggle-line"></span>
-    <span class="toggle-line"></span>
-  </div>
-
   <aside class="sidebar">
 
     <div class="sidebar-inner sidebar-nav-active sidebar-toc-active">
@@ -160,13 +172,13 @@
         <!--/noindex-->
 
         <div class="site-overview-wrap sidebar-panel">
-          <div class="site-author site-overview-item animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
+          <div class="site-author animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
     <img class="site-author-image" itemprop="image" alt="viseator(吴迪)"
       src="/images/avatar.jpg">
   <p class="site-author-name" itemprop="name">viseator(吴迪)</p>
   <div class="site-description" itemprop="description">永远欣赏那些可以行我所不能行之事的人</div>
 </div>
-<div class="site-state-wrap site-overview-item animated">
+<div class="site-state-wrap animated">
   <nav class="site-state">
       <div class="site-state-item site-state-posts">
         <a href="/archives">
@@ -186,67 +198,57 @@
       </div>
   </nav>
 </div>
-  <div class="links-of-author site-overview-item animated">
+  <div class="links-of-author animated">
       <span class="links-of-author-item">
-        <a href="https://github.com/viseator" title="GitHub → https:&#x2F;&#x2F;github.com&#x2F;viseator" rel="noopener" target="_blank"><i class="fab fa-github fa-fw"></i>GitHub</a>
+        <a href="https://github.com/viseator" title="GitHub → https:&#x2F;&#x2F;github.com&#x2F;viseator" rel="noopener me" target="_blank"><i class="fab fa-github fa-fw"></i>GitHub</a>
       </span>
       <span class="links-of-author-item">
-        <a href="mailto:viseator@gmail.com" title="E-Mail → mailto:viseator@gmail.com" rel="noopener" target="_blank"><i class="fa fa-envelope fa-fw"></i>E-Mail</a>
+        <a href="mailto:viseator@gmail.com" title="E-Mail → mailto:viseator@gmail.com" rel="noopener me" target="_blank"><i class="fa fa-envelope fa-fw"></i>E-Mail</a>
       </span>
   </div>
-  <div class="cc-license site-overview-item animated" itemprop="license">
+  <div class="cc-license animated" itemprop="license">
     <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh" class="cc-opacity" rel="noopener" target="_blank"><img src="https://cdnjs.cloudflare.com/ajax/libs/creativecommons-vocabulary/2020.11.3/assets/license_badges/small/by_nc_sa.svg" alt="Creative Commons"></a>
-  </div>
-
-
-  <div class="links-of-blogroll site-overview-item animated">
-    <div class="links-of-blogroll-title"><i class="fa fa-link fa-fw"></i>
-      Links
-    </div>
-    <ul class="links-of-blogroll-list">
-        <li class="links-of-blogroll-item">
-          <a href="https://www.hustunique.com/" title="https:&#x2F;&#x2F;www.hustunique.com&#x2F;" rel="noopener" target="_blank">UniqueStudio</a>
-        </li>
-        <li class="links-of-blogroll-item">
-          <a href="http://blog.codedragon.tech/" title="http:&#x2F;&#x2F;blog.codedragon.tech&#x2F;" rel="noopener" target="_blank">BlackDragon</a>
-        </li>
-        <li class="links-of-blogroll-item">
-          <a href="http://imzhwk.com/" title="http:&#x2F;&#x2F;imzhwk.com&#x2F;" rel="noopener" target="_blank">imzhwk</a>
-        </li>
-        <li class="links-of-blogroll-item">
-          <a href="http://moe.petnakanojo.com/" title="http:&#x2F;&#x2F;moe.petnakanojo.com&#x2F;" rel="noopener" target="_blank">PetnaKanojo</a>
-        </li>
-        <li class="links-of-blogroll-item">
-          <a href="http://alexandertang.cn/" title="http:&#x2F;&#x2F;alexandertang.cn&#x2F;" rel="noopener" target="_blank">Alexander</a>
-        </li>
-        <li class="links-of-blogroll-item">
-          <a href="https://qzwlecr.github.io/" title="https:&#x2F;&#x2F;qzwlecr.github.io&#x2F;" rel="noopener" target="_blank">qzwlecr</a>
-        </li>
-        <li class="links-of-blogroll-item">
-          <a href="http://www.kurokoi.moe/" title="http:&#x2F;&#x2F;www.kurokoi.moe&#x2F;" rel="noopener" target="_blank">Kurokoi</a>
-        </li>
-    </ul>
   </div>
 
         </div>
       </div>
     </div>
-  </aside>
-  <div class="sidebar-dimmer"></div>
-
-
-    </header>
 
     
-  <div class="back-to-top" role="button" aria-label="返回顶部">
-    <i class="fa fa-arrow-up"></i>
-    <span>0%</span>
-  </div>
+    <div class="sidebar-inner sidebar-blogroll">
+      <div class="links-of-blogroll animated">
+        <div class="links-of-blogroll-title"><i class="fa fa-link fa-fw"></i>
+          链接
+        </div>
+        <ul class="links-of-blogroll-list">
+            <li class="links-of-blogroll-item">
+              <a href="https://www.hustunique.com/" title="https:&#x2F;&#x2F;www.hustunique.com&#x2F;" rel="noopener" target="_blank">UniqueStudio</a>
+            </li>
+            <li class="links-of-blogroll-item">
+              <a href="http://blog.codedragon.tech/" title="http:&#x2F;&#x2F;blog.codedragon.tech&#x2F;" rel="noopener" target="_blank">BlackDragon</a>
+            </li>
+            <li class="links-of-blogroll-item">
+              <a href="http://imzhwk.com/" title="http:&#x2F;&#x2F;imzhwk.com&#x2F;" rel="noopener" target="_blank">imzhwk</a>
+            </li>
+            <li class="links-of-blogroll-item">
+              <a href="http://moe.petnakanojo.com/" title="http:&#x2F;&#x2F;moe.petnakanojo.com&#x2F;" rel="noopener" target="_blank">PetnaKanojo</a>
+            </li>
+            <li class="links-of-blogroll-item">
+              <a href="http://alexandertang.cn/" title="http:&#x2F;&#x2F;alexandertang.cn&#x2F;" rel="noopener" target="_blank">Alexander</a>
+            </li>
+            <li class="links-of-blogroll-item">
+              <a href="https://qzwlecr.github.io/" title="https:&#x2F;&#x2F;qzwlecr.github.io&#x2F;" rel="noopener" target="_blank">qzwlecr</a>
+            </li>
+            <li class="links-of-blogroll-item">
+              <a href="http://www.kurokoi.moe/" title="http:&#x2F;&#x2F;www.kurokoi.moe&#x2F;" rel="noopener" target="_blank">Kurokoi</a>
+            </li>
+        </ul>
+      </div>
+    </div>
+  </aside>
 
-<noscript>
-  <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
-</noscript>
 
+    </div>
 
     <div class="main-inner post posts-expand">
 
@@ -272,7 +274,7 @@
     </span>
 
     <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
-      <meta itemprop="name" content="从开始到微信/支付宝/Airbnb/抖音Offer——我的大学客户端开发学习之路（二）过程——技术学习与个人成长 | viseator's blog">
+      <meta itemprop="name" content="从开始到微信&#x2F;支付宝&#x2F;Airbnb&#x2F;抖音Offer——我的大学客户端开发学习之路（二）过程——技术学习与个人成长 | viseator's blog">
       <meta itemprop="description" content="">
     </span>
       <header class="post-header">
@@ -302,13 +304,6 @@
     </span>
 
   
-    <span id="/2020/07/25/university_2/" class="post-meta-item leancloud_visitors" data-flag-title="从开始到微信/支付宝/Airbnb/抖音Offer——我的大学客户端开发学习之路（二）过程——技术学习与个人成长" title="阅读次数">
-      <span class="post-meta-item-icon">
-        <i class="far fa-eye"></i>
-      </span>
-      <span class="post-meta-item-text">阅读次数：</span>
-      <span class="leancloud-visitors-count"></span>
-    </span>
 </div>
 
         </div>
@@ -317,11 +312,10 @@
     
     
     
-    <div class="post-body" itemprop="articleBody">
-        <h1 id="写在前面"><a href="#写在前面" class="headerlink" title="写在前面"></a>写在前面</h1><p>首先原谅我用这样的标题来博得关注和点击，因为思前想后也只有我所拿到的Offer才最能在一定程度上代表能力，为我下面将要分享的内容作背书。</p>
+    <div class="post-body" itemprop="articleBody"><h1 id="写在前面"><a href="#写在前面" class="headerlink" title="写在前面"></a>写在前面</h1><p>首先原谅我用这样的标题来博得关注和点击，因为思前想后也只有我所拿到的Offer才最能在一定程度上代表能力，为我下面将要分享的内容作背书。</p>
 <p>在最开始准备写这篇文章的时候只是想像往常那样放在我的博客上作为自己的回忆和总结，不太想去获得别人的关注；但另一个声音告诉我这些东西和之前的技术文章不太一样，这些经验和教训可能可以帮助到很多刚刚踏入校门的新人们，或多或少地产生一些价值。</p>
 <p>既然决定了写这篇文章是为了创造价值，那么只有分享出来，让更多感兴趣的人看到才能创造更多的价值，这就是此时此刻你能看到这篇文章的原因。</p>
-<a id="more"></a>
+<span id="more"></span>
 
 <hr>
 <p>由于文章的篇幅已经远超最初的预想，所以会拆成几篇分别在<strong>微信公众号VirMe</strong>发出（确实是公众号最适合创作与分享，还烦请关注），所有文章共用开头部分，特此说明。</p>
@@ -339,11 +333,12 @@
 <p>最后，本文表达的内容都是一些自己的看法，也<strong>仅代表个人的观点</strong>，受文笔和经验所限，表达不当之处敬请包涵，也恳请经验更加丰富的前辈多多指正。</p>
 <h1 id="正文"><a href="#正文" class="headerlink" title="正文"></a>正文</h1><p>大学四年的经历很长，总归不是三言两语就能表达清楚的，每个人所处的阶段不同可能感兴趣的内容也不同，为了保证阅读体验，会主要分为三篇文章（非通用内容和一些书籍推荐等会后面另行发出）：</p>
 <ul>
-<li><p>对刚进入大学、想要在未来从事开发工作的大一大二新生的一些建议:</p>
-<p><a href="https://www.viseator.com/2020/05/24/university_1/">从开始到微信/支付宝/Airbnb/抖音Offer——我的大学客户端开发学习之路（一）开始——步入大学生活</a></p>
-</li>
+<li>对刚进入大学、想要在未来从事开发工作的大一大二新生的一些建议:</li>
+</ul>
+<p> <a href="https://www.viseator.com/2020/05/24/university_1/">从开始到微信&#x2F;支付宝&#x2F;Airbnb&#x2F;抖音Offer——我的大学客户端开发学习之路（一）开始——步入大学生活</a></p>
+<ul>
 <li><p>如何在大学阶段学习计算机并获得快速的技术成长</p>
-<p><a href="https://www.viseator.com/2020/07/25/university_2/">从开始到微信/支付宝/Airbnb/抖音Offer——我的大学客户端开发学习之路（二）过程——技术学习与个人成长</a></p>
+<p><a href="https://www.viseator.com/2020/07/25/university_2/">从开始到微信&#x2F;支付宝&#x2F;Airbnb&#x2F;抖音Offer——我的大学客户端开发学习之路（二）过程——技术学习与个人成长</a></p>
 </li>
 <li><p>关于实习；如何准备面试、在面试中展现自己以及最终的选择</p>
 </li>
@@ -360,8 +355,8 @@
 <p>我在大一加入团队后，整个大一只因为班级聚会出过两次校门，印象深刻的是每天骑车背着十来斤的游戏本来回相距3公里团队与教学楼好几趟，进了大学后第一年反而瘦了十斤。大二实习后，除去每天朝十晚九的工作时间，回学校后也会再学习两三个小时，基本上都是一两点再回寝室睡觉，和保研的室友一学期也见不着几回面。</p>
 <p>也是因为我相信我付出的时间远远超过大部分竞争者，在大三找工作的面试中才能有比较难得的自信，也让我敢厚着脸皮在这里写一些东西与大家分享。</p>
 <p>当然也不是说大学生活的全部就应该是学习技术，我也因为对这些的投入牺牲了很多其他东西，这是我的选择，但大学中确实还有很多技术以外的事情值得我们去尝试，在最后再来谈这点。希望下面的内容可以对你的技术成长起到帮助。</p>
-<h3 id="应尽早知道的事情：方法与效率"><a href="#应尽早知道的事情：方法与效率" class="headerlink" title="应尽早知道的事情：方法与效率"></a>应尽早知道的事情：方法与效率</h3><p>既然想要获得技术成长就一定要付出时间，为什么有的人已经花费了很多时间但是没有相应的成长，不同人付出相同的时间能获得的技术成长是不是相同的呢？显然不是。因为真正获取到的东西=<strong>时间x效率</strong>，效率在很大程度上影响了最终的产出。</p>
-<p>而对于计算机的学习来说，不同人之间效率的差距极大，有时候会有数倍之多，这就造成了花同样的时间，一些掌握方法、效率极高的人学到的知识/完成的项目会是其他人的数倍。尽早知道这些方法，意味着尽早积累优势，一些受用终身的东西可以帮助你在漫长的职业生涯中获得极大的回报。很多理念包括提升效率这点本身很多人工作多年后才能意识到，却是大学中团队mentor教会我的第一课，所以与前辈交流经验是很重要的。</p>
+<h3 id="应尽早知道的事情：方法与效率"><a href="#应尽早知道的事情：方法与效率" class="headerlink" title="应尽早知道的事情：方法与效率"></a>应尽早知道的事情：方法与效率</h3><p>既然想要获得技术成长就一定要付出时间，为什么有的人已经花费了很多时间但是没有相应的成长，不同人付出相同的时间能获得的技术成长是不是相同的呢？显然不是。因为真正获取到的东西&#x3D;<strong>时间x效率</strong>，效率在很大程度上影响了最终的产出。</p>
+<p>而对于计算机的学习来说，不同人之间效率的差距极大，有时候会有数倍之多，这就造成了花同样的时间，一些掌握方法、效率极高的人学到的知识&#x2F;完成的项目会是其他人的数倍。尽早知道这些方法，意味着尽早积累优势，一些受用终身的东西可以帮助你在漫长的职业生涯中获得极大的回报。很多理念包括提升效率这点本身很多人工作多年后才能意识到，却是大学中团队mentor教会我的第一课，所以与前辈交流经验是很重要的。</p>
 <p>在这里，我就将我和团队所受用的一些方法和理念分享给大家。</p>
 <h4 id="接受一手资料"><a href="#接受一手资料" class="headerlink" title="接受一手资料"></a>接受一手资料</h4><p>刚进入团队的新人都会有着一个相同的第0期任务：配置上网环境（上Google，你懂的）、安装Linux与Linux下开发、使用hexo搭建博客。在第一次新人期的CodeReview时，我的mentor顺手就打开了Google，将我的语言设置成了英文：</p>
 <img src="/images/uni/2_2.png">
@@ -372,7 +367,7 @@
 <p>不要担心你的英语水平不够阅读这些资料，Mentor原话是“你能考上大学的英语水平就足够了”，技术类的文章其实语言很直白，难度低很多，也完全不需要另外专门去学习，直接上手就是最快的办法，很多生词查几回就熟了。本人高考英语16年全国卷132分，从大一开始尽可能阅读英文后到了大二基本上适应了英文环境，之后基本上都是有英文原文绝不看翻译版。</p>
 <h5 id="使用Google"><a href="#使用Google" class="headerlink" title="使用Google"></a>使用Google</h5><p>搜索资料与文章是我们除了看书以外学习技术和解决问题的另一大来源，在Google之前有统计的时候团队有学长统计过年搜索次数可达到1.2万次，而搜索结果的质量很大程度上就决定了我们能否找到正确的答案和接受的内容质量。但在英文搜索方面，百度确实做得远不如Google。</p>
 <p>首先，百度的搜索结果是为中文优化的，所以即使你搜索的关键词是纯英文的，得到的结果也大部分会是中文的关联性不强的内容，而Google在设置为英文结果后则不会有这一问题，基本一搜一个准，在一些情况下Google也会展示部分高质量的中文内容。</p>
-<p>其次，由于国外部分技术网站无法访问（包括Android的官方文档和间歇性失联的github），所以百度对这部分网站内容的索引很少，比较明显的是Google搜索各种类/接口/方法出现的前几条结果一定有官方的文档页面（也是最为推荐的了解类库的方式——阅读文档），而百度则是各种博客平台中质量参差不齐的文章（有些时间非常久远，也存在到处转载的重复文章）：</p>
+<p>其次，由于国外部分技术网站无法访问（包括Android的官方文档和间歇性失联的github），所以百度对这部分网站内容的索引很少，比较明显的是Google搜索各种类&#x2F;接口&#x2F;方法出现的前几条结果一定有官方的文档页面（也是最为推荐的了解类库的方式——阅读文档），而百度则是各种博客平台中质量参差不齐的文章（有些时间非常久远，也存在到处转载的重复文章）：</p>
 <img src="/images/uni/2_3.png">
 
 <p>虽然CSDN、简书上不乏高质量的博主和文章，奈何低质量的内容实在太多，需要花大量的时间甄别，而官方文档始终是最权威的资料来源，但很多所谓的Android开发者却从来没有打开过官方的文档和guide页面。</p>
@@ -389,23 +384,23 @@
 <h5 id="Linux"><a href="#Linux" class="headerlink" title="Linux"></a>Linux</h5><p>前面提到过团队新人的第0期任务之一就是安装Linux与Linux下开发，大部分人可能都听过Linux，但是从来没想过要主动去使用它，更别说作为主力操作系统日常使用。</p>
 <p>我在大一刚入学的时候为了安装Linux（而且是团队推荐的比较激进的Arch Linux），整整用了两个礼拜，也是因为第一次尝试靠着官方的文档，在什么基础知识都没有的情况下摸索着安装，期间也不知推倒从来了多少次。也是这段经历驱使我后来写了篇如何安装Arch Linux的博客，意外收获了十几万的浏览量。当然像是Ubuntu这种更加大众的发行版的安装就不会有这么困难，基本上都是一键安装了。</p>
 <p>从安装Linux后，我就基本上抛弃了windows，开始使用Linux作为主力操作系统进行后面的学习和开发，直到实习后转向macOS（真香）。事实证明，Linux是一个对开发者非常友好的操作系统，深入使用Linux可以带来很多好处，同时，熟悉Linux环境也是计算机专业毕业生必不可少的技能。</p>
-<p>首先比较直观的，windows下比较头疼的开发环境配置问题在Linux里基本都是一行命令就能解决的，包管理器会帮你处理所有的依赖项和对应的配置，有着庞大的开发者群体，基本上碰到的系统/环境问题都可以很容易找到解决办法；字体渲染比windows好很多，看着舒服；不用像windows那样用ssh、git这种命令行工具都需要下载专门的客户端，Linux的命令行环境非常强大，利用shell编程，配合各种命令行工具，就可以非常方便的进行各种操作，在效率上会远高于windows下使用图形界面完成相同的操作；对于后台方向的同学来说，在Linux上部署服务、熟悉UNIX编程更是基础技能。</p>
+<p>首先比较直观的，windows下比较头疼的开发环境配置问题在Linux里基本都是一行命令就能解决的，包管理器会帮你处理所有的依赖项和对应的配置，有着庞大的开发者群体，基本上碰到的系统&#x2F;环境问题都可以很容易找到解决办法；字体渲染比windows好很多，看着舒服；不用像windows那样用ssh、git这种命令行工具都需要下载专门的客户端，Linux的命令行环境非常强大，利用shell编程，配合各种命令行工具，就可以非常方便的进行各种操作，在效率上会远高于windows下使用图形界面完成相同的操作；对于后台方向的同学来说，在Linux上部署服务、熟悉UNIX编程更是基础技能。</p>
 <p>更重要的是，Linux继承自UNIX，几乎是伴随着操作系统的进化而来，有着完全开放的源码、架构和独特的设计哲学。它化繁为简，比起windows的黑盒来说更加透明、干净、简洁，从中你可以了解操作系统运行的每一部分：网络、内存管理、文件系统、进线程调度等。借由这实际且成熟的操作系统，可以帮助我们理解、学习相关知识，大学课程中知名的高质量实验如CS:APP（深入理解计算机系统）的lab、MIT 6.828的lab、南大的ics-pa等无一不是建立在Linux环境的基础上的。</p>
 <p>与IDE类似，对于这种每天都要长时间接触、使用的工具，花上一些时间配置、熟悉所带来的效率提升是非常划算的。在安装完Linux后，我又在差不多两个月的时间里没事就折腾桌面环境、配置各种快捷键，当完全熟悉以后就发现自己再也回不去windows那死板的、毫无提升潜力的桌面环境了。</p>
 <p>对于Android开发者，学习Linux的过程也就是对Android底层所依赖的Linux层面的学习过程，对Linux的理解越充分，对Android整体设计和与系统紧密关联的部分的认识就越充分。举个典型例子，Android的整套权限系统其实就是基于Linux的文件权限系统实现的，通过巧妙的用户和组的设置从内核层面保证了安全性，又避免了重复造轮子，非常简洁与优雅。</p>
 <p>说了这么多，还是为了向大家<strong>推荐去尝试Linux，更希望可以将Linux作为自己的主力系统</strong>（macOS当然也行，但是还是有朋友在mac上装Linux用的……）。Linux远没有想象中的遥不可及和难以掌握，还是那个道理，虽然有学习成本，但其能带来的知识和效率上的收益会远远超出付出的成本。</p>
 <h4 id="再谈效率"><a href="#再谈效率" class="headerlink" title="再谈效率"></a>再谈效率</h4><p>程序员是非常注重效率的群体，很多人都对工具与开发环境有着执着的追求，在公司的大团队里一定会有人专门来研发工具和优化流程，提高所有人的开发效率。因为效率意味着在有限的时间成本中获得更大的收益，并且是改善的越早，累积的收益就会越大。</p>
-<p>对个人来说也是如此，一旦当你发现有什么事情阻碍了你的学习/开发效率的时候，就应该意识到要去想办法改进；也要多关注、交流，了解可以使用什么工具或是方法来提高自己的效率。效率不是一切，但一旦你有了对效率的追求，就可以在成长的道路上不断提速。</p>
+<p>对个人来说也是如此，一旦当你发现有什么事情阻碍了你的学习&#x2F;开发效率的时候，就应该意识到要去想办法改进；也要多关注、交流，了解可以使用什么工具或是方法来提高自己的效率。效率不是一切，但一旦你有了对效率的追求，就可以在成长的道路上不断提速。</p>
 <h3 id="基础知识的重要性及如何学习"><a href="#基础知识的重要性及如何学习" class="headerlink" title="基础知识的重要性及如何学习"></a>基础知识的重要性及如何学习</h3><p>在前文中已经非常多次强调了基础知识的重要性，基础知识主要指一些计算机科学中较为基础、通用的知识，包括被称为“四大基础”的计算机组成原理、算法与数据结构、操作系统、计算机网络和其他例如C语言、汇编、数据库、计算机体系结构、编译原理等。</p>
 <p>可以发现这些都为计算机专业开设的课程，具体学校、学院会根据侧重不同开设数电、模电等偏底层的课程或是游戏开发、面向对象编程等上层课程，这部分课程可以根据兴趣选择深入程度，优先级会比前面这些通用的课程低一些。</p>
 <p>在回答应该花多少精力学习基础知识时，我的回答通常是四个字“<strong>往死里学</strong>”。基础知识的重要性可以体现在以下几个方面：</p>
-<h4 id="基础知识决定了学习能力和深度"><a href="#基础知识决定了学习能力和深度" class="headerlink" title="基础知识决定了学习能力和深度"></a>基础知识决定了学习能力和深度</h4><h5 id="学习能力"><a href="#学习能力" class="headerlink" title="学习能力"></a>学习能力</h5><p>整个计算机的知识体系其实很像计算机网络里面的分层模型，每一层都只关注这一层应该做的事情，在低一层提供的抽象的基础之上进行开发的同时为高一层提供抽象接口。计算机从最基本的硬件（数电/模电）开始，到计算机组成原理如何用电路组成基本的冯诺曼依体系计算机，到ISA指令集提供软硬件接口，到操作系统形成对硬件的管理和抽象，再到编译原理、汇编语言等打通高级语言与可执行程序间的鸿沟，最后到我们日常所接触的上层应用的开发。</p>
+<h4 id="基础知识决定了学习能力和深度"><a href="#基础知识决定了学习能力和深度" class="headerlink" title="基础知识决定了学习能力和深度"></a>基础知识决定了学习能力和深度</h4><h5 id="学习能力"><a href="#学习能力" class="headerlink" title="学习能力"></a>学习能力</h5><p>整个计算机的知识体系其实很像计算机网络里面的分层模型，每一层都只关注这一层应该做的事情，在低一层提供的抽象的基础之上进行开发的同时为高一层提供抽象接口。计算机从最基本的硬件（数电&#x2F;模电）开始，到计算机组成原理如何用电路组成基本的冯诺曼依体系计算机，到ISA指令集提供软硬件接口，到操作系统形成对硬件的管理和抽象，再到编译原理、汇编语言等打通高级语言与可执行程序间的鸿沟，最后到我们日常所接触的上层应用的开发。</p>
 <p>以华科为例，教授这些知识的顺序通常会从高级语言层面、最容易理解的C语言开始，</p>
 <p>因为学习语言不至于太过枯燥，也可以尽早培养最基本的编程能力。但是因为一开始所学的C语言已经是较为上层的知识，没有底层的知识背景，通常是很难学明白的。</p>
-<p>就像是绝大多数人（包括我）在一上来就学习C语言的时候，会面对编译时的错误和运行时的SegmentFault等感到头疼，因为没有编译原理/编译器和操作系统的基础知识，我们只能选择查阅资料或者请教别人来直接找到解决的办法，而对其真正发生的原因一无所知；也会对类似于指针和地址的概念感到难以理解；更不用说理解堆上内存分配和函数栈帧这种概念了。</p>
+<p>就像是绝大多数人（包括我）在一上来就学习C语言的时候，会面对编译时的错误和运行时的SegmentFault等感到头疼，因为没有编译原理&#x2F;编译器和操作系统的基础知识，我们只能选择查阅资料或者请教别人来直接找到解决的办法，而对其真正发生的原因一无所知；也会对类似于指针和地址的概念感到难以理解；更不用说理解堆上内存分配和函数栈帧这种概念了。</p>
 <p>而对基础知识的学习，就是建立完整的知识体系、更加深入地理解计算机（程序）工作原理的过程。一旦学习了汇编语言，对C语言到汇编的对应关系有了了解以后，就能很容易地理解指针是以什么形式存在和被CPU所理解的，这个时候就会对C语言的认识更加深入与清晰。同时，汇编语言又会帮助你在后面的课程中理解操作系统的启动、编译的流程等等知识。</p>
 <p><strong>这是一个滚雪球的过程，对已有知识的充分理解，可以帮助你在能更加容易地学习新的知识的同时不断巩固和加深已有的知识，最终雪球越滚越快也会越来越大。计算机的学习曲线就是一条开始缓慢，而后不断提速直至达到一个人理解能力的极限的曲线，基础知识扎实的同学的学习速度和理解能力会远远超出基础知识不牢靠的同学，拉开越来越大的差距。</strong></p>
-<p>如图所示，可以认为学习能力=学到的技术能力/花费的精力，而大约50%的人由于没有对基础知识足够重视，一直会处于开始时很低的学习能力水平；有大约30%的人在学习完大学所有的课程后意识到基础知识对于学习的帮助，但毕业也意味着失去了最佳的学习基础知识的时机，毕业后很少会有大学中这么完整的时间沉下心来学习基础知识；同时有20%的人毕业时在基础知识上的积累已经越过了开始时增长较慢的过程，达到了较高的水平，这样的知识积累对毕业后的技术成长是非常重要的。</p>
+<p>如图所示，可以认为学习能力&#x3D;学到的技术能力&#x2F;花费的精力，而大约50%的人由于没有对基础知识足够重视，一直会处于开始时很低的学习能力水平；有大约30%的人在学习完大学所有的课程后意识到基础知识对于学习的帮助，但毕业也意味着失去了最佳的学习基础知识的时机，毕业后很少会有大学中这么完整的时间沉下心来学习基础知识；同时有20%的人毕业时在基础知识上的积累已经越过了开始时增长较慢的过程，达到了较高的水平，这样的知识积累对毕业后的技术成长是非常重要的。</p>
 <img src="/images/uni/2_6.png" width="30%" height="30%">
 
 <p>我在大学中的切身体会就是我把一批人远远地甩在了后面，而在我前面的人同样遥不可及。而这些走在最前面的人通常就是大学之前已经积累了很多计算机知识，入学时的学习能力已经甩开其他人一大截的人。在花同样的时间的前提下，在短期内他们的知识水平会一直比我们高，并且差距也会越来越大。</p>
@@ -416,10 +411,10 @@
 <li>技术深度的另一部分可以体现在对软件架构的设计能力上，而操作系统、计算机网络、数据库系统等课程中的设计理念和原则都是非常经典和优秀的，对这些系统设计的学习可以潜移默化地提升我们的软件设计能力。当时读到Android系统源码中对于输入事件的处理代码时，突然发现这不就是组成原理中CPU流水线的设计吗，后来来微信以后也在代码中发现了类似的设计，这就是优秀设计的魅力。</li>
 </ul>
 <p>这两点放在其他开发岗位也是大同小异，<strong>你所写的代码总会运行在底层所提供的环境之上，对于底层环境的理解需要的往往就是更多的基础知识，同时基础知识中经典的设计也可以有助于设计出更好的代码架构。这就是基础知识对于技术深度的重要性。</strong></p>
-<h4 id="基础知识是面试时的重中之重"><a href="#基础知识是面试时的重中之重" class="headerlink" title="基础知识是面试时的重中之重"></a>基础知识是面试时的重中之重</h4><p>在我所经历的面试中，越是能力要求高的公司/岗位，对于基础知识的考察就越重视。很多人不能理解，基础知识大家都知道会考察，考察的问题也大同小异，为什么这些面试官还会不厌其烦地问这些问题？</p>
+<h4 id="基础知识是面试时的重中之重"><a href="#基础知识是面试时的重中之重" class="headerlink" title="基础知识是面试时的重中之重"></a>基础知识是面试时的重中之重</h4><p>在我所经历的面试中，越是能力要求高的公司&#x2F;岗位，对于基础知识的考察就越重视。很多人不能理解，基础知识大家都知道会考察，考察的问题也大同小异，为什么这些面试官还会不厌其烦地问这些问题？</p>
 <p>对于每个刚从大学毕业、想从事开发岗的候选人来说，无论是否是所谓科班出身，通用的基础知识一定是衡量大学中对于计算机知识的掌握程度的最佳标准。一是所有人都会去学，不会出现刚好问到没接触过的方向的情况；二是对于基础知识的考察非常容易分辨真实水平，虽然面经网上一抓一大把，问题也就那么几个，但对于基础知识的掌握程度更多的靠的是前面所说的，不同知识间的相互印证和加深。同样一个问题，或许靠背诵准备好的“标准答案”可以说个大概，但只要面试官一旦再往下深入一步，或是提及相关的知识，就非常容易看出来到底是对这些知识有深入理解和关联还是只背过面经。</p>
 <p>举个例子，“进程和线程的区别”是操作系统的一道非常经典的面试题，很多人都能轻松背出这个标准答案：“进程是操作系统资源分配的基本单位，而线程是任务调度和执行的基本单位”，但深入一步问“操作系统为进程分配了哪些资源？”，“操作系统为什么要进行线程调度，是如何进行的呢？”，这就不是大多数人能答得出来的了，更不用说面试官可以一步步深挖，直到知道面试者的认识极限。对如此庞大的知识体系的考察，决不是靠面经就能应付过去的。（百度搜了下这个问题排名第一的CSDN文章竟然是错的……）</p>
-<p>为了提前对面试者的基础知识进行筛选和节省面试投入，现在各个大厂都会进行笔试进行考察，也非常流行进行交叉面试，让不是这个方向的面试官考察通用能力。<strong>事实证明，基础知识牢靠的面试者会非常容易得到面试官的好评，通过率也往往非常高，毕竟语言和具体的开发方向工作后都可以慢慢学习，唯独基础知识是必须在大学中才能学好的。</strong>明白了这一点，又怎会不去重视大学中基础知识的学习呢？</p>
+<p>为了提前对面试者的基础知识进行筛选和节省面试投入，现在各个大厂都会进行笔试进行考察，也非常流行进行交叉面试，让不是这个方向的面试官考察通用能力。**事实证明，基础知识牢靠的面试者会非常容易得到面试官的好评，通过率也往往非常高，毕竟语言和具体的开发方向工作后都可以慢慢学习，唯独基础知识是必须在大学中才能学好的。**明白了这一点，又怎会不去重视大学中基础知识的学习呢？</p>
 <h4 id="如何学习基础知识"><a href="#如何学习基础知识" class="headerlink" title="如何学习基础知识"></a>如何学习基础知识</h4><p>花了这么大的篇幅介绍基础知识的重要性，还是想让大家从心里<strong>认同基础知识的价值</strong>，这是开始学习的第一步：弄清楚为什么要学，这样才不至于在这个过程中感到迷茫和动摇。下面就介绍一些我对于基础知识学习的经验。</p>
 <h5 id="关于学校开设的课程"><a href="#关于学校开设的课程" class="headerlink" title="关于学校开设的课程"></a>关于学校开设的课程</h5><p>前面说过，我们要学习的基础知识在大学中几乎都开设了对应的课程，那么是不是跟着学校教授的进度走就行了呢？答案是<strong>学校教授的基础知识对我们来说应该是远远不够的</strong>。</p>
 <p>首先大学目前开设的课程的学时远远不足，以华科为例，像是计算机操作系统这种核心课程的学时也只有64，这么短的时间内想要把操作系统弄清楚是很困难的，事实上做完MIT 6.828这种优秀的操作系统课程的实验所需要花的时间可能都不止64个小时。受限于学时的限制，老师也不得不省略一些较为深入的内容，而只能关注于把关键部分讲清楚，像是组成原理这种课程，课上所会教授的部分其实只有《计算机体系结构——量化研究方法》这本书内容的附录部分。而想要真正完整、全面地认识一门基础课程，光靠课堂上的这点时间是远远不够的。</p>
@@ -442,9 +437,9 @@
 <li><strong>在学完上面的基础后强烈推荐在大一到大二上学期的时间内看完《深入理解计算机系统（原书第3版）》，也就是大名鼎鼎的CS:APP</strong>，这本书在知乎等平台备受推崇，书名看上去也非常高大上，容易让人误以为这是一本非常高阶的书。<br>但事实上这书的英文名直译过来也就是“计算机系统：一个程序员的视角”，来源于CMU给大二学生开设的基础课”Introduction to Computer System(ICS)”，是很多后续课程的前置课程，对能力背景的要求也仅有基本的C语言和汇编的知识（没有也不要紧，书里还会教……），所以<strong>最适合阅读的时机就是大一大二</strong>。<br>这本书的优点我在这里不再多说，“<strong>价值超过等重量黄金的无价资源宝库</strong>”这样的评价丝毫不会夸张，这是技术书里第一本能让我读起来感到非常“爽”的书，读完以后你会第一次认识到计算机到底是如何工作的，虽然不是非常深入细节，但是这样的宏观认识可以极大地帮助你后面深入的学习。<br>在这里想说的是，这本书大多数人都听过，甚至都买来读过，但是真正能把它读完的人却很少，更不用说做完这本书精髓的11个Lab的人更是凤毛菱角（很惭愧我也没能做完）。首先因为这本书的体量很大（我买的原版足足有1000多页，拿着就像两块砖头），需要花大量的时间阅读，其次是其中有的章节在缺乏背景的情况下读起来确实会比较吃力（例如第四章处理器架构大部分人都会选择跳过去，不过这本书绝大部分内容已经写得非常通俗易懂了），劝退了不少人。其实我认为这书里的内容完全搞懂是不太可能的，因为它只是个Introduction，让你形成宏观概念，引入你深入学习，这本书的目的就达到了，所以对于不懂的地方大可先跳过，之后总会有一天反应过来原来如此的。<br>而这本书的Lab是非常推荐在假期花上一整天的时间去做的，这几个Lab都是实验中非常难得的精品，在与知识深度结合的同时又不缺乏趣味性和挑战性（Bomb Lab拆炸弹、Attack Lab做攻击），就像是游戏一样。<br>相信我，尽早看完这本书和做Lab，会让你受益匪浅。</li>
 <li>再往后就是几门经典课程了，有了CS:APP的积累，我觉得以什么顺序来学问题不是太大，大多数情况下也是几门一起学的，这些核心的课程除编译原理外建议在大二完成：<ul>
 <li>计算机操作系统：《现代操作系统》、《操作系统设计与实现》、《操作系统：精髓与设计原理》、《操作系统概念》这几本书其实各有优劣、评价褒贬不一，我看的第一本是《现代操作系统》，其他几本都是翻过一下，可以根据自己的兴趣选择，大不了还是都看一遍……如果觉得还不够的话可以试试《Linux内核完全剖析》等偏应用的书籍。另外推荐MIT 6.828的配套实验和南大的ics-pa，都是非常精品的实验。</li>
-<li>计算机网络：推荐清华大学出版社的《计算机网络》和<strong>英文版的</strong>《计算机网络: 自顶向下方法》（这本书翻译实在太烂，中文版不推荐）。前者是自底向上的，可能一开始比较难理解，后面几章就好了。后者可以作为参考或者看的第二本书。另外，方向相关想要继续深入的同学后续可以看《TCP/IP详解》这套书。</li>
+<li>计算机网络：推荐清华大学出版社的《计算机网络》和<strong>英文版的</strong>《计算机网络: 自顶向下方法》（这本书翻译实在太烂，中文版不推荐）。前者是自底向上的，可能一开始比较难理解，后面几章就好了。后者可以作为参考或者看的第二本书。另外，方向相关想要继续深入的同学后续可以看《TCP&#x2F;IP详解》这套书。</li>
 <li>计算机组成原理：推荐也是神作的《计算机体系结构：量化研究方法》，这本书比较偏硬件，可以根据自己情况选择性读（我也没有读完）。</li>
-<li>编译原理：机械工业出版社《编译原理》，也就是久负盛名的“龙书”，有些学校把编译原理作为选修课，我觉得作为计算机专业本科的封顶课程，是非常有必要学习的。有的同学可能觉得，我又不从事编译器相关的工作，学编译原理有必要吗。其实编译器要解决的问题就是搭建用户语言与机器语言间的桥梁，也是一个将一种表示方式转换为另一种表示的通用问题，<strong>虽然编译器是特殊的，但其能解决的问题是通用的，它解决问题的方式和思路也是经典和优秀的，这些东西都值得我们学习。</strong>在微信实习的学长和我其实都用到了编译原理来解决一些问题，其实它离我们的日常开发并不遥远。</li>
+<li>编译原理：机械工业出版社《编译原理》，也就是久负盛名的“龙书”，有些学校把编译原理作为选修课，我觉得作为计算机专业本科的封顶课程，是非常有必要学习的。有的同学可能觉得，我又不从事编译器相关的工作，学编译原理有必要吗。其实编译器要解决的问题就是搭建用户语言与机器语言间的桥梁，也是一个将一种表示方式转换为另一种表示的通用问题，**虽然编译器是特殊的，但其能解决的问题是通用的，它解决问题的方式和思路也是经典和优秀的，这些东西都值得我们学习。**在微信实习的学长和我其实都用到了编译原理来解决一些问题，其实它离我们的日常开发并不遥远。</li>
 </ul>
 </li>
 </ul>
@@ -452,7 +447,7 @@
 <p>一方面是不懂的地方可以暂时跳过，另一方面是<strong>如果一本书读完还觉得云里雾里，完全没了解到这门课程的内容，那么绝对不能就此罢休</strong>，可以换个课程学一段时间再回过头来再细读一遍，或者干脆就换本书继续学。还是前面所说的，基础知识值得我们“往死里学”。</p>
 <h3 id="基础知识之外"><a href="#基础知识之外" class="headerlink" title="基础知识之外"></a>基础知识之外</h3><p>花了这么多的篇幅讲基础知识，那是不是把所有的学习时间全放在基础知识上就行了呢？虽然可以这样，但是纯粹的基础知识的学习有一个弊端是过于理论，除了几个精品的实验之外就几乎没有实践、编码的机会了，这样的学习过程会比较枯燥，不容易长期坚持如此。所谓实践出真知，总得来看纯粹的理论学习还是不利于自己对于知识的理解掌握与应用的。</p>
 <p>另外，由于计算机的毕业生也越来越多，企业对毕业生的要求除了“基础知识扎实”之外也开始要求“有相关开发、项目经验优先”，对于想要拿到比较好的Offer的同学来说这更是必要条件。就像上一篇文章所讲的那样，大学中从零到掌握一个方向的内容都不太可能，公司里的开发岗位也通常也是按方向设置的，所以在大学中还是要深入一个方向，把这个方向做深做精会更有利于就业的同学。具体如何选择方向请见上一篇文章。</p>
-<p><strong>所以，清楚基础知识重要性的同时，还要协调好对自己方向相关内容的学习和实践。</strong>我大一的时候这两者所花费的时间大约是一比一，在团队的时间基本上都在做项目、写Android；上课和其他时间基本都会用来看书学基础。到大二大三如果有项目/实习的时候基本上大部分都会在开发上，周末或者晚上空下来的时候就会抓紧学基础，甚至一段时间没看基础的书就会有一种莫名的罪恶感……对我来说学习基础知识反而成了代码写累了的时候的一种消遣，能静下心来看书的时候不多，抱着享受的心态来学习的感觉是很不错的。</p>
+<p>**所以，清楚基础知识重要性的同时，还要协调好对自己方向相关内容的学习和实践。**我大一的时候这两者所花费的时间大约是一比一，在团队的时间基本上都在做项目、写Android；上课和其他时间基本都会用来看书学基础。到大二大三如果有项目&#x2F;实习的时候基本上大部分都会在开发上，周末或者晚上空下来的时候就会抓紧学基础，甚至一段时间没看基础的书就会有一种莫名的罪恶感……对我来说学习基础知识反而成了代码写累了的时候的一种消遣，能静下心来看书的时候不多，抱着享受的心态来学习的感觉是很不错的。</p>
 <p>下面就介绍一些基础知识学习之外，应该重视的事情。</p>
 <h4 id="码量"><a href="#码量" class="headerlink" title="码量"></a>码量</h4><p>我觉得大学里的计算机学习，除了基础知识之外，第二重要的就是码量。写代码是一个程序员基本得不能再基本的东西，对于初学者来说，码量的积累是非常重要的，这决定了在毕业时你能否成为一名合格甚至优秀的工程师。</p>
 <p>看书学习是一个非常理论的过程，很多的东西只有在实际的编码中才能体会到，就算你把快速排序的算法描述看个几十遍以至于倒背如流，真正第一次写的时候十有八九还是会出错，毕竟<strong>书本教会你的更多的还是理念和思想，而没有一本书会教你“如何把代码写出来”和“代码写出来出了问题该怎么解决”，而解决这两个问题，即提高工程能力的终极办法还是多写代码。</strong></p>
@@ -468,17 +463,17 @@
 <p>大学中的项目来源有几种：</p>
 <ul>
 <li>企业为了加强和学校的联系和合作（其实也就是希望吸引更多的毕业生到公司去工作），专门为学生设计的项目。这些项目可能是公司已经实现的东西，或者是比较边缘没有人力来支持的技术点，很少会有公司真正急需的东西来给到在校学生来做（这种一般直接外包了）。<br>这类项目的技术要求最低，只要做的东西还过的去就会有一些报酬，一些比较重视的公司还会邀请你去参观公司，配备公司里的导师作交流等等。建议在大一大二时间比较宽裕，其他项目机会也比较少的情况下多接触这种项目，对上手做项目、开拓眼界等还是很有帮助的，也不用太考虑技术栈和自己方向是否匹配的问题，毕竟项目难度不会太大，了解一下其他技术也是很好的。</li>
-<li>自己想做/团队想一起做的项目。这类项目一般是自己或者团队里的其他人出于兴趣，想去实现某个东西，比如团队之前有做过微博的第三方客户端、520的表白墙、团队的BBS，甚至是为了Linux能够认证校园网而诞生的mentohust。<br>这类项目其实是最推荐去做的，因为自己的项目不用受什么限制，可以实现很多自己的想法和尝试技术。但是这里要强调一定是自己感兴趣的，因为这种项目没有金钱的回报，也没有其他人的约束，能不能做下去全靠自己的兴趣，只有真正投入进去才能把这种项目做好。<br>我大学中最引以为傲的项目就是学长拉我一起做的一个用于生成带字幕的Gif图表情包的APP“表情锅”（原型是一个网站，诞生了“为所欲为”等一系列表情包，学长和作者认识）。当时我们两个人开发了两三个月的时间，基本上所有的空闲时间都投入在上面了。当然收获也很多，技术上按自己的想法完全使用Kotlin来开发、深度使用RxJava、接触交叉编译等，学到了很多新东西；产品上把应用上架后收获了几十万的下载量，也得到了很多认可。大学中如果有机会去实现自己想做的一些事情，就大胆地尝试吧。</li>
+<li>自己想做&#x2F;团队想一起做的项目。这类项目一般是自己或者团队里的其他人出于兴趣，想去实现某个东西，比如团队之前有做过微博的第三方客户端、520的表白墙、团队的BBS，甚至是为了Linux能够认证校园网而诞生的mentohust。<br>这类项目其实是最推荐去做的，因为自己的项目不用受什么限制，可以实现很多自己的想法和尝试技术。但是这里要强调一定是自己感兴趣的，因为这种项目没有金钱的回报，也没有其他人的约束，能不能做下去全靠自己的兴趣，只有真正投入进去才能把这种项目做好。<br>我大学中最引以为傲的项目就是学长拉我一起做的一个用于生成带字幕的Gif图表情包的APP“表情锅”（原型是一个网站，诞生了“为所欲为”等一系列表情包，学长和作者认识）。当时我们两个人开发了两三个月的时间，基本上所有的空闲时间都投入在上面了。当然收获也很多，技术上按自己的想法完全使用Kotlin来开发、深度使用RxJava、接触交叉编译等，学到了很多新东西；产品上把应用上架后收获了几十万的下载量，也得到了很多认可。大学中如果有机会去实现自己想做的一些事情，就大胆地尝试吧。</li>
 <li>自行申报的学院项目。在华科每年学院会有大学生创新项目的申报，这种建议是把上一条里面自己做的项目进行申报，可以报销一些经费什么的。</li>
 <li>外包项目。这个就水比较深了，来源的渠道各种各样，有各种朋友介绍的、老师联系的甚至还有寝室楼下贴小广告的……因为市场中的外包公司的报价会比较高，而给学生出的价钱就可以低很多，所以有些公司就会打起大学生的主意，甚至还有专门从外面接项目然后包给学生做的“二道贩子”。所以在遇到这种项目的时候首先要看看项目的甲方是否可靠；再就是做的东西是否对自己的技术成长有帮助，主要还是看技术栈是否符合自己的方向，毕竟这种项目一般就是要做完整的软件或是APP了，需要投入的精力还是很多的，如果不是自己想做的方向如果没做好那就连技术经验都积累不了了；最后还要衡量一下工作量和报酬的关系，接触到的比较靠谱的外包基本上一天不会低于500，如果发现对方不断增加工作或者不想付出应给的钱的话，还是果断退出为好，相同的时间做一些自己想做的项目对技术成长更有帮助，光是为了赚钱没必要。</li>
 </ul>
 <p>最后就是比赛了，各种面向大学生的比赛还是非常推荐参加的，一般都是比较好的与他人合作、交流的机会，在技术上也可以有很多成长，像是hackday这种一天内开发项目的比赛，基本上一天能写到十几个小时、几千行的代码。也可以在参加一些比赛的时候顺便做一些自己想做的项目，我大二参加学校的手机应用设计比赛时就从团队拉了一个产品和设计，然后一个人肝了两周的时间写了个相机类的APP，最后拿到了冠军，后来这个应用也成为了我的第一个上架应用。</p>
-<p>总的来说，大学里做项目、参加比赛的试错成本真的很低，关键是对自己的技术成长和视野有没有帮助，如果发现项目/比赛是个坑，也可以尽早跳出来。我完整做下来出结果的项目其实也不多，更多的是发现这事不靠谱就鸽了，只要多尝试，被坑多了也就明白了，总会有靠谱的项目的，<strong>而这个过程收获的是实实在在的实践经验和码量，这才是最重要的。</strong></p>
+<p>总的来说，大学里做项目、参加比赛的试错成本真的很低，关键是对自己的技术成长和视野有没有帮助，如果发现项目&#x2F;比赛是个坑，也可以尽早跳出来。我完整做下来出结果的项目其实也不多，更多的是发现这事不靠谱就鸽了，只要多尝试，被坑多了也就明白了，总会有靠谱的项目的，<strong>而这个过程收获的是实实在在的实践经验和码量，这才是最重要的。</strong></p>
 <h4 id="技术博客"><a href="#技术博客" class="headerlink" title="技术博客"></a>技术博客</h4><p>团队成员必做的第0期任务里还有最后一点没有谈过，就是搭建自己的技术博客，为什么要有自己的技术博客呢？其实写博客更多的是给自己总结，其实和做笔记一个道理，把学习的一些东西做个记录和积累，一些比较难和有深度的东西，如果不及时地记录和总结，很有可能一段时间以后自己就忘了。</p>
 <p>所以我博客里大部分内容还是实验的报告（在做完实验以后从头梳理了一遍实验的过程，加深印象和理解）、Android源码的分析（这些如果不记录下来，需要的时候再去翻源码效率太低了）和一些技术点的分析，如果能用文字把这些东西讲清楚，就说明是真的理解了。这些东西后来自己写代码想不起来的时候还会自己打开翻翻，到了面试前也会再拿来复习，好记性不如烂笔头的道理在技术学习上也一样适用。</p>
 <p>另一方面，和做笔记不同的是，博客是公开的、可以被搜索到的，写博客不但是自己的积累，也是一种分享，很多自己分析源码的时候也搜不到相关的资料，这种原创的内容是可以为他人产生价值的。我之前也没想到自己重装5、6次以后写的Arch Linux安装教程后来会有十几万的访问量，也时常有人留言、发邮件表示感谢，会由衷地感到开心，这个时候才发现其实分享能带来的价值远远超乎我的想象。这几篇文章也算是一些更加大胆的尝试，希望能产生更多的价值。</p>
 <p>最后，比较功利的角度，有原创的技术博客在简历上一定是加分项，因为会去总结技术、分享技术的人通常也会是热爱技术的，比较上心的面试官会提前看看博客，也是了解技术能力和热情的一个窗口，我在大二能面过头条很大原因就是博客上的文章得到了面试官的认可。</p>
-<h4 id="上架应用-上线项目"><a href="#上架应用-上线项目" class="headerlink" title="上架应用/上线项目"></a>上架应用/上线项目</h4><p>上架应用/上线项目其实代表的是真正可以被用户使用的项目，因为一个项目真正有人用才是有价值的，上线和上架意味着这是一个完整的产品，要进行迭代，对用户负责，这和课内做的项目或是一些企业给的项目还是有很大的区别的。因此自己做的项目还是要尽力保证质量，想办法上线运营并进行迭代，把项目做完善才能发挥它最大的价值。</p>
+<h4 id="上架应用-上线项目"><a href="#上架应用-上线项目" class="headerlink" title="上架应用&#x2F;上线项目"></a>上架应用&#x2F;上线项目</h4><p>上架应用&#x2F;上线项目其实代表的是真正可以被用户使用的项目，因为一个项目真正有人用才是有价值的，上线和上架意味着这是一个完整的产品，要进行迭代，对用户负责，这和课内做的项目或是一些企业给的项目还是有很大的区别的。因此自己做的项目还是要尽力保证质量，想办法上线运营并进行迭代，把项目做完善才能发挥它最大的价值。</p>
 <h3 id="心态"><a href="#心态" class="headerlink" title="心态"></a>心态</h3><p>前文介绍了很多方法性质的东西，但经历过高三的同学应该都清楚，心态也是成长过程中需要重视的另一方面。</p>
 <h4 id="对技术保持敬畏心——切忌自我膨胀"><a href="#对技术保持敬畏心——切忌自我膨胀" class="headerlink" title="对技术保持敬畏心——切忌自我膨胀"></a>对技术保持敬畏心——切忌自我膨胀</h4><p>学计算机会很容易让人产生成就感，解决一个bug、完成一个功能、实现一个trick，都会让人体验到很强的满足感，这样的反馈是很多人喜欢上编程的原因，但一些人会把这样的成就感变为自己的优越感，会刻意去吹捧一些自己完成了但是别人没完成的东西，在和别人比较后觉得自己掌握了很多东西已经足够了，从而固步自封，对技术浅尝辄止。</p>
 <img src="/images/uni/2_7.png" width="30%" height="30%">
@@ -493,19 +488,19 @@
 <p>大二上学期要结束时，偶然看到团队群里有学长发布的深圳头条急招客户端实习生的消息，当时其实对自己的技术水平并没有太多的把握，但还是抱着“试试肯定没错”的心态铁着头写了份简历推了过去，然后就被安排了人生的第一次面试，却也出乎意料地跟面试官格外聊得来（甚至聊到忘记做笔试），后面的Leader面感觉也非常好（至今还觉得是面试体验最好的一次），面完以后就觉得自己可能可以去实习了。然后在某一天的上午，在寝室床上收到了offer call，一如加入联创时的梦幻，但是这次是实实在在的勇气换回来的。</p>
 <p><strong>有时候最困难的，就是跨出尝试的第一步。</strong></p>
 <h3 id="技术之外的个人成长"><a href="#技术之外的个人成长" class="headerlink" title="技术之外的个人成长"></a>技术之外的个人成长</h3><p>这篇文章的前面部分讲的几乎都是关于技术的东西，虽然技术能力对于一名计算机专业的学生来说很重要，但个人成长包含的方面太多太多，技术并不能代表一切，更不能决定一切。</p>
-<p>最显著的一点，到了真正去公司实习，走向工作岗位的时候，会发现开发的工作并不只是每天闷头写代码，而是需要花一大部分时间在与其他人的沟通上，与产品沟通需求、与设计沟通交互、与同事沟通方案，乃至大部分公司的绩效/晋升还需要进行沟通和答辩。</p>
+<p>最显著的一点，到了真正去公司实习，走向工作岗位的时候，会发现开发的工作并不只是每天闷头写代码，而是需要花一大部分时间在与其他人的沟通上，与产品沟通需求、与设计沟通交互、与同事沟通方案，乃至大部分公司的绩效&#x2F;晋升还需要进行沟通和答辩。</p>
 <p>因此，沟通能力会在很大程度上影响一个人的发展，功利地说，面试中很大一部分也是在考察候选人的沟通能力，身边也有很多技术能力足够，但是因为面试沟通能力不足而没有通过的例子。所以有时候在团队里，比起闷头写代码，我更鼓励大家多聊天聚餐活动。</p>
 <p>而沟通能力也只是个人成长这个庞大的话题中的很小一部分，这些所谓的“软素质”并不是通过一些方法或者经验就可以快速提升的，对这些内容我自己也正走在路上，所以也不再赘述了。在这里想表达的是千万不要把提升技术当成成长中唯一需要关注的事情，在大学里可以做的很多事情会比学习技术更加有意义。</p>
 <p>我大学中绝大多数的时间都放在了技术上，除去大一参加了学生会、当了一年半班长之外，剩下的时间就是团队、公司和宿舍三点一线了，这样的大学生活我想不是大多数人所期待的，但回忆起大学中最值得开心的事情，并不是技术做得多好或拿了多少Offer，而是和队友们一起合作和成长的过程；也不是得到了多少荣誉或赚到了多少钱，而是靠着自己赚的钱带女朋友一起去了很多地方。<strong>真正的快乐，来自于技术为我们创造的价值。</strong></p>
 <p><strong>最后的最后，还是要强调一下“身体是革命的本钱”这句话，身体的健康是这一切的一切的前提，失去了健康意味着人生就此变换了方向，以前做的大部分努力都将付之一炬，这是绝大部分人所承受不起的。</strong></p>
 <p><strong>知易行难，与君共勉。</strong></p>
 <hr>
-<p>这是全文的第二部分，介绍了如何在大学阶段学习计算机并获得快速的技术成长。在下一篇文章中，将主要介绍一些实习/工作相关的内容和面试的经验。</p>
+<p>这是全文的第二部分，介绍了如何在大学阶段学习计算机并获得快速的技术成长。在下一篇文章中，将主要介绍一些实习&#x2F;工作相关的内容和面试的经验。</p>
 <p><strong>如果以上的内容对你有所帮助，欢迎你把它分享给更多人，谢谢！</strong></p>
 <p>如果有任何想法、疑问、意见或是建议，欢迎关注公众号VirMe留言交流。</p>
 <p><img src="/images/wechat_channel.jpg"></p>
-<p><a href="https://www.viseator.com/2020/05/24/university_1/">从开始到微信/支付宝/Airbnb/抖音Offer——我的大学客户端开发学习之路（一）开始——步入大学生活</a></p>
-<p><a href="https://www.viseator.com/2020/07/25/university_2/">从开始到微信/支付宝/Airbnb/抖音Offer——我的大学客户端开发学习之路（二）过程——技术学习与个人成长</a></p>
+<p><a href="https://www.viseator.com/2020/05/24/university_1/">从开始到微信&#x2F;支付宝&#x2F;Airbnb&#x2F;抖音Offer——我的大学客户端开发学习之路（一）开始——步入大学生活</a></p>
+<p><a href="https://www.viseator.com/2020/07/25/university_2/">从开始到微信&#x2F;支付宝&#x2F;Airbnb&#x2F;抖音Offer——我的大学客户端开发学习之路（二）过程——技术学习与个人成长</a></p>
 
     </div>
 
@@ -515,7 +510,7 @@
 
     <footer class="post-footer">
           <div class="reward-container">
-  <div></div>
+  <div>请我一杯咖啡吧！</div>
   <button>
     赞赏
   </button>
@@ -544,7 +539,7 @@
       <a href="https://www.viseator.com/2020/07/25/university_2/" title="从开始到微信&#x2F;支付宝&#x2F;Airbnb&#x2F;抖音Offer——我的大学客户端开发学习之路（二）过程——技术学习与个人成长">https://www.viseator.com/2020/07/25/university_2/</a>
   </li>
   <li class="post-copyright-license">
-    <strong>版权声明： </strong>本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh" rel="noopener" target="_blank"><i class="fab fa-fw fa-creative-commons"></i>BY-NC-SA</a> 许可协议。转载请注明出处！
+      <strong>版权声明： </strong>本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh" rel="noopener" target="_blank"><i class="fab fa-fw fa-creative-commons"></i>BY-NC-SA</a> 许可协议。转载请注明出处！
   </li>
 </ul>
 </div>
@@ -555,13 +550,15 @@
   <div class="social-list">
 
       <div class="social-item">
-        <a target="_blank" class="social-link" href="/images/wechat_channel.jpg">
-          <span class="icon">
-            <i class="fab fa-weixin"></i>
+          <span class="social-link">
+            <span class="icon">
+              <i class="fab fa-weixin"></i>
+            </span>
+
+            <span class="label">微信公众号</span>
           </span>
 
-          <span class="label">微信公众号</span>
-        </a>
+          <img class="social-item-img" src="/images/wechat_channel.jpg">
       </div>
   </div>
 </div>
@@ -574,13 +571,13 @@
 
           <div class="post-nav">
             <div class="post-nav-item">
-                <a href="/2020/05/24/university_1/" rel="prev" title="从开始到微信/支付宝/Airbnb/抖音Offer——我的大学客户端开发学习之路（一）开始——步入大学生活">
-                  <i class="fa fa-chevron-left"></i> 从开始到微信/支付宝/Airbnb/抖音Offer——我的大学客户端开发学习之路（一）开始——步入大学生活
+                <a href="/2020/05/24/university_1/" rel="prev" title="从开始到微信&#x2F;支付宝&#x2F;Airbnb&#x2F;抖音Offer——我的大学客户端开发学习之路（一）开始——步入大学生活">
+                  <i class="fa fa-angle-left"></i> 从开始到微信/支付宝/Airbnb/抖音Offer——我的大学客户端开发学习之路（一）开始——步入大学生活
                 </a>
             </div>
             <div class="post-nav-item">
                 <a href="/2022/06/08/android_live/" rel="next" title="【微信小游戏直播】Android跨进程渲染推流实践">
-                  【微信小游戏直播】Android跨进程渲染推流实践 <i class="fa fa-chevron-right"></i>
+                  【微信小游戏直播】Android跨进程渲染推流实践 <i class="fa fa-angle-right"></i>
                 </a>
             </div>
           </div>
@@ -600,15 +597,14 @@
   <footer class="footer">
     <div class="footer-inner">
 
-
-<div class="copyright">
-  &copy; 2016 – 
-  <span itemprop="copyrightYear">2022</span>
-  <span class="with-love">
-    <i class="fa fa-rocket"></i>
-  </span>
-  <span class="author" itemprop="copyrightHolder">viseator(吴迪)</span>
-</div>
+  <div class="copyright">
+    &copy; 2016 – 
+    <span itemprop="copyrightYear">2026</span>
+    <span class="with-love">
+      <i class="fa fa-rocket"></i>
+    </span>
+    <span class="author" itemprop="copyrightHolder">viseator(吴迪)</span>
+  </div>
   <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/mist/" rel="noopener" target="_blank">NexT.Mist</a> 强力驱动
   </div>
 
@@ -616,25 +612,20 @@
   </footer>
 
   
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js" integrity="sha256-XL2inqUJaslATFnHdJOi9GfQ60on8Wx1C2H8DYiN1xY=" crossorigin="anonymous"></script>
-<script src="/js/comments.js"></script><script src="/js/utils.js"></script><script src="/js/motion.js"></script><script src="/js/schemes/muse.js"></script><script src="/js/next-boot.js"></script>
+  <div class="toggle sidebar-toggle" role="button">
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+  </div>
+  <div class="back-to-top" role="button" aria-label="返回顶部">
+    <i class="fa fa-arrow-up fa-lg"></i>
+    <span>0%</span>
+  </div>
 
-  
-<script src="https://cdnjs.cloudflare.com/ajax/libs/algoliasearch/4.13.1/algoliasearch-lite.umd.js" integrity="sha256-g68T2rU86flpyzVWWCcZxWGWISTfOXVwEpZgyKOaZ1c=" crossorigin="anonymous"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/instantsearch.js/4.41.0/instantsearch.production.min.js" integrity="sha256-pcI4/FMJoWdUH2NCwYH6FZDY6z/UoWVAqsKjqTpcMx8=" crossorigin="anonymous"></script><script src="/js/third-party/search/algolia-search.js"></script>
-
-
-
-
-
-  
-
-
-  <script class="next-config" data-name="leancloud_visitors" type="application/json">{"enable":true,"app_id":"AAU0wN4LvPrxF8ldkUTOV1ly-gzGzoHsz","app_key":"shxNGHkps7WDMLyCkIKIKSSM","server_url":null,"security":false}</script>
-  <script src="/js/third-party/statistics/lean-analytics.js"></script>
-
-
-<script src="/js/third-party/comments/livere.js"></script>
+<noscript>
+  <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
+</noscript>
+<script src="/js/third-party/comments/livere.js?v=8.29.1" defer></script>
 
 </body>
 </html>

@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width">
-<meta name="theme-color" content="#F5F5F5"><meta name="generator" content="Hexo 6.2.0">
-
+<meta name="theme-color" content="#F5F5F5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: dark)"><meta name="generator" content="Hexo 8.1.2">
 
   <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
@@ -12,14 +12,14 @@
   <link rel="mask-icon" href="/images/logo.svg" color="#F5F5F5">
   <link rel="manifest" href="/images/manifest.json">
 
-<link rel="stylesheet" href="/css/main.css">
+<link rel="stylesheet" href="/css/main.css?v=8.29.1">
 
-<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato:300,300italic,400,400italic,700,700italic%7CAladin:300,300italic,400,400italic,700,700italic%7CPT+Mono:300,300italic,400,400italic,700,700italic&display=swap&subset=latin,latin-ext">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Aladin:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=PT+Mono:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap&subset=latin,latin-ext">
 
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" integrity="sha256-DfWjNxDkM94fVBWx1H5BMMp0Zq7luBlV8QRcSES7s+0=" crossorigin="anonymous">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha256-4Lad8m4ZWW1Lgb9+sMVLYEfnIh7BjV1NQMEe79Pviks=" crossorigin="anonymous">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
 
-<script class="next-config" data-name="main" type="application/json">{"hostname":"www.viseator.com","root":"/","images":"/images","scheme":"Mist","darkmode":false,"version":"8.12.1","exturl":false,"sidebar":{"position":"right","display":"post","padding":18,"offset":12},"copycode":{"enable":true,"style":null},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":"livere","storage":true,"lazyload":false,"nav":null,"activeClass":"livere"},"stickytabs":false,"motion":{"enable":true,"async":false,"transition":{"post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"prism":false,"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"},"algolia":{"appID":"HYRROWXF5U","apiKey":"24035990f7a74ccf1ec2cf8d264b6207","indexName":"vir","hits":{"per_page":10}}}</script><script src="/js/config.js"></script>
+<script class="next-config" data-name="main" type="application/json">{"hostname":"www.viseator.com","root":"/","images":"/images","scheme":"Mist","darkmode":true,"version":"8.29.1","exturl":false,"sidebar":{"position":"right","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":"livere","storage":true,"lazyload":false,"nav":null,"activeClass":"livere"},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"},"algolia":{"appID":"HYRROWXF5U","apiKey":"24035990f7a74ccf1ec2cf8d264b6207","indexName":"vir","hits":{"per_page":10}}}</script><script src="/js/config.js?v=8.29.1" defer></script>
 
     <meta name="description" content="背景近期，微信小游戏支持了视频号一键开播，将微信升级到最新版本，打开腾讯系小游戏（如跳一跳、欢乐斗地主等），在右上角菜单就可以看到发起直播的按钮一键成为游戏主播了： 微信小游戏出于性能和安全等一系列考虑，运行在一个独立的进程中，在该环境中不会初始化视频号直播相关的模块，这就意味着小游戏的音视频数据必须跨进程传输到主进程进行推流，给我们实现小游戏直播带来了一系列挑战。">
 <meta property="og:type" content="article">
@@ -52,24 +52,43 @@
 <link rel="canonical" href="https://www.viseator.com/2022/06/08/android_live/">
 
 
-
 <script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-CN","comments":true,"permalink":"https://www.viseator.com/2022/06/08/android_live/","path":"2022/06/08/android_live/","title":"【微信小游戏直播】Android跨进程渲染推流实践"}</script>
 
 <script class="next-config" data-name="calendar" type="application/json">""</script>
 <title>【微信小游戏直播】Android跨进程渲染推流实践 | viseator's blog</title>
   
     <script async src="https://www.googletagmanager.com/gtag/js?id=UA-93455229-1"></script>
-  <script class="next-config" data-name="google_analytics" type="application/json">{"tracking_id":"UA-93455229-1","only_pageview":false}</script>
-  <script src="/js/third-party/analytics/google-analytics.js"></script>
+  <script class="next-config" data-name="google_analytics" type="application/json">{"tracking_id":"UA-93455229-1","only_pageview":false,"measure_protocol_api_secret":null}</script>
+  <script src="/js/third-party/analytics/google-analytics.js?v=8.29.1" defer></script>
 
-  <script src="/js/third-party/analytics/baidu-analytics.js"></script>
+  <script src="/js/third-party/analytics/baidu-analytics.js?v=8.29.1" defer></script>
   <script async src="https://hm.baidu.com/hm.js?825cced91f7243ff630582af2a1a81d7"></script>
 
 
 
 
+
+
+
+  
+<script src="/js/utils.js?v=8.29.1" defer></script><script src="/js/motion.js?v=8.29.1" defer></script><script src="/js/sidebar.js?v=8.29.1" defer></script><script src="/js/next-boot.js?v=8.29.1" defer></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/algoliasearch/5.57.0/lite/builds/browser.umd.js" integrity="sha256-NJrnXIMFVRGMM2IieD83YpTvsPPIFKKyj4K/MNyTRQU=" crossorigin="anonymous" defer></script><script src="/js/third-party/search/algolia-search.js?v=8.29.1" defer></script>
+
+
+
+
+
+
+
+  
+
+
+
+
+
   <noscript>
-    <link rel="stylesheet" href="/css/noscript.css">
+    <link rel="stylesheet" href="/css/noscript.css?v=8.29.1">
   </noscript>
 </head>
 
@@ -77,14 +96,10 @@
   <div class="headband"></div>
 
   <main class="main">
-    <header class="header" itemscope itemtype="http://schema.org/WPHeader">
-      <div class="header-inner"><div class="site-brand-container">
-  <div class="site-nav-toggle">
-    <div class="toggle" aria-label="切换导航栏" role="button">
-        <span class="toggle-line"></span>
-        <span class="toggle-line"></span>
-        <span class="toggle-line"></span>
-    </div>
+    <div class="column">
+      <header class="header" itemscope itemtype="http://schema.org/WPHeader"><div class="site-brand-container">
+  <div class="site-nav-search popup-trigger" aria-label="搜索" role="button">
+      <i class="fa fa-search fa-fw fa-lg"></i>
   </div>
 
   <div class="site-meta">
@@ -97,10 +112,8 @@
       <p class="site-subtitle" itemprop="description">吴迪的博客</p>
   </div>
 
-  <div class="site-nav-right">
-    <div class="toggle popup-trigger">
-        <i class="fa fa-search fa-fw fa-lg"></i>
-    </div>
+  <div class="site-nav-toggle" aria-label="切换导航栏" role="button">
+      <i class="fa fa-ellipsis fa-fw fa-lg"></i>
   </div>
 </div>
 
@@ -117,34 +130,33 @@
 
 
 
-  <div class="search-pop-overlay">
-    <div class="popup search-popup"><div class="search-header">
-  <span class="search-icon">
-    <i class="fa fa-search"></i>
-  </span>
-  <div class="search-input-container"></div>
-  <span class="popup-btn-close" role="button">
-    <i class="fa fa-times-circle"></i>
-  </span>
-</div>
-<div class="search-result-container">
-  <div class="algolia-stats"><hr></div>
-  <div class="algolia-hits"></div>
-  <div class="algolia-pagination"></div>
-</div>
-
+  
+  <template id="search-popup-template"><div class="search-pop-overlay">
+    <div class="popup search-popup">
+      <div class="search-header">
+        <span class="search-icon">
+          <i class="fa fa-search"></i>
+        </span>
+        <div class="search-input-container">
+          <input autocomplete="off" autocapitalize="off" maxlength="80"
+                placeholder="搜索..." spellcheck="false"
+                type="search" class="search-input">
+        </div>
+        <span class="popup-btn-close" role="button">
+          <i class="fa fa-times-circle"></i>
+        </span>
+      </div>
+      <div class="search-result-container">
+        <div class="search-result-icon">
+          <i class="fab fa-algolia fa-5x"></i>
+        </div>
+      </div>
     </div>
-  </div>
+  </div></template>
 
-</div>
+</header>
         
   
-  <div class="toggle sidebar-toggle" role="button">
-    <span class="toggle-line"></span>
-    <span class="toggle-line"></span>
-    <span class="toggle-line"></span>
-  </div>
-
   <aside class="sidebar">
 
     <div class="sidebar-inner sidebar-nav-active sidebar-toc-active">
@@ -165,13 +177,13 @@
         <!--/noindex-->
 
         <div class="site-overview-wrap sidebar-panel">
-          <div class="site-author site-overview-item animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
+          <div class="site-author animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
     <img class="site-author-image" itemprop="image" alt="viseator(吴迪)"
       src="/images/avatar.jpg">
   <p class="site-author-name" itemprop="name">viseator(吴迪)</p>
   <div class="site-description" itemprop="description">永远欣赏那些可以行我所不能行之事的人</div>
 </div>
-<div class="site-state-wrap site-overview-item animated">
+<div class="site-state-wrap animated">
   <nav class="site-state">
       <div class="site-state-item site-state-posts">
         <a href="/archives">
@@ -191,67 +203,57 @@
       </div>
   </nav>
 </div>
-  <div class="links-of-author site-overview-item animated">
+  <div class="links-of-author animated">
       <span class="links-of-author-item">
-        <a href="https://github.com/viseator" title="GitHub → https:&#x2F;&#x2F;github.com&#x2F;viseator" rel="noopener" target="_blank"><i class="fab fa-github fa-fw"></i>GitHub</a>
+        <a href="https://github.com/viseator" title="GitHub → https:&#x2F;&#x2F;github.com&#x2F;viseator" rel="noopener me" target="_blank"><i class="fab fa-github fa-fw"></i>GitHub</a>
       </span>
       <span class="links-of-author-item">
-        <a href="mailto:viseator@gmail.com" title="E-Mail → mailto:viseator@gmail.com" rel="noopener" target="_blank"><i class="fa fa-envelope fa-fw"></i>E-Mail</a>
+        <a href="mailto:viseator@gmail.com" title="E-Mail → mailto:viseator@gmail.com" rel="noopener me" target="_blank"><i class="fa fa-envelope fa-fw"></i>E-Mail</a>
       </span>
   </div>
-  <div class="cc-license site-overview-item animated" itemprop="license">
+  <div class="cc-license animated" itemprop="license">
     <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh" class="cc-opacity" rel="noopener" target="_blank"><img src="https://cdnjs.cloudflare.com/ajax/libs/creativecommons-vocabulary/2020.11.3/assets/license_badges/small/by_nc_sa.svg" alt="Creative Commons"></a>
-  </div>
-
-
-  <div class="links-of-blogroll site-overview-item animated">
-    <div class="links-of-blogroll-title"><i class="fa fa-link fa-fw"></i>
-      Links
-    </div>
-    <ul class="links-of-blogroll-list">
-        <li class="links-of-blogroll-item">
-          <a href="https://www.hustunique.com/" title="https:&#x2F;&#x2F;www.hustunique.com&#x2F;" rel="noopener" target="_blank">UniqueStudio</a>
-        </li>
-        <li class="links-of-blogroll-item">
-          <a href="http://blog.codedragon.tech/" title="http:&#x2F;&#x2F;blog.codedragon.tech&#x2F;" rel="noopener" target="_blank">BlackDragon</a>
-        </li>
-        <li class="links-of-blogroll-item">
-          <a href="http://imzhwk.com/" title="http:&#x2F;&#x2F;imzhwk.com&#x2F;" rel="noopener" target="_blank">imzhwk</a>
-        </li>
-        <li class="links-of-blogroll-item">
-          <a href="http://moe.petnakanojo.com/" title="http:&#x2F;&#x2F;moe.petnakanojo.com&#x2F;" rel="noopener" target="_blank">PetnaKanojo</a>
-        </li>
-        <li class="links-of-blogroll-item">
-          <a href="http://alexandertang.cn/" title="http:&#x2F;&#x2F;alexandertang.cn&#x2F;" rel="noopener" target="_blank">Alexander</a>
-        </li>
-        <li class="links-of-blogroll-item">
-          <a href="https://qzwlecr.github.io/" title="https:&#x2F;&#x2F;qzwlecr.github.io&#x2F;" rel="noopener" target="_blank">qzwlecr</a>
-        </li>
-        <li class="links-of-blogroll-item">
-          <a href="http://www.kurokoi.moe/" title="http:&#x2F;&#x2F;www.kurokoi.moe&#x2F;" rel="noopener" target="_blank">Kurokoi</a>
-        </li>
-    </ul>
   </div>
 
         </div>
       </div>
     </div>
-  </aside>
-  <div class="sidebar-dimmer"></div>
-
-
-    </header>
 
     
-  <div class="back-to-top" role="button" aria-label="返回顶部">
-    <i class="fa fa-arrow-up"></i>
-    <span>0%</span>
-  </div>
+    <div class="sidebar-inner sidebar-blogroll">
+      <div class="links-of-blogroll animated">
+        <div class="links-of-blogroll-title"><i class="fa fa-link fa-fw"></i>
+          链接
+        </div>
+        <ul class="links-of-blogroll-list">
+            <li class="links-of-blogroll-item">
+              <a href="https://www.hustunique.com/" title="https:&#x2F;&#x2F;www.hustunique.com&#x2F;" rel="noopener" target="_blank">UniqueStudio</a>
+            </li>
+            <li class="links-of-blogroll-item">
+              <a href="http://blog.codedragon.tech/" title="http:&#x2F;&#x2F;blog.codedragon.tech&#x2F;" rel="noopener" target="_blank">BlackDragon</a>
+            </li>
+            <li class="links-of-blogroll-item">
+              <a href="http://imzhwk.com/" title="http:&#x2F;&#x2F;imzhwk.com&#x2F;" rel="noopener" target="_blank">imzhwk</a>
+            </li>
+            <li class="links-of-blogroll-item">
+              <a href="http://moe.petnakanojo.com/" title="http:&#x2F;&#x2F;moe.petnakanojo.com&#x2F;" rel="noopener" target="_blank">PetnaKanojo</a>
+            </li>
+            <li class="links-of-blogroll-item">
+              <a href="http://alexandertang.cn/" title="http:&#x2F;&#x2F;alexandertang.cn&#x2F;" rel="noopener" target="_blank">Alexander</a>
+            </li>
+            <li class="links-of-blogroll-item">
+              <a href="https://qzwlecr.github.io/" title="https:&#x2F;&#x2F;qzwlecr.github.io&#x2F;" rel="noopener" target="_blank">qzwlecr</a>
+            </li>
+            <li class="links-of-blogroll-item">
+              <a href="http://www.kurokoi.moe/" title="http:&#x2F;&#x2F;www.kurokoi.moe&#x2F;" rel="noopener" target="_blank">Kurokoi</a>
+            </li>
+        </ul>
+      </div>
+    </div>
+  </aside>
 
-<noscript>
-  <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
-</noscript>
 
+    </div>
 
     <div class="main-inner post posts-expand">
 
@@ -307,13 +309,6 @@
     </span>
 
   
-    <span id="/2022/06/08/android_live/" class="post-meta-item leancloud_visitors" data-flag-title="【微信小游戏直播】Android跨进程渲染推流实践" title="阅读次数">
-      <span class="post-meta-item-icon">
-        <i class="far fa-eye"></i>
-      </span>
-      <span class="post-meta-item-text">阅读次数：</span>
-      <span class="leancloud-visitors-count"></span>
-    </span>
 </div>
 
         </div>
@@ -322,8 +317,7 @@
     
     
     
-    <div class="post-body" itemprop="articleBody">
-        <h1 id="背景"><a href="#背景" class="headerlink" title="背景"></a>背景</h1><p>近期，微信小游戏支持了视频号一键开播，将微信升级到最新版本，打开腾讯系小游戏（如跳一跳、欢乐斗地主等），在右上角菜单就可以看到发起直播的按钮一键成为游戏主播了：<br><img src="/images/android_live_1.png" width="30%"></p>
+    <div class="post-body" itemprop="articleBody"><h1 id="背景"><a href="#背景" class="headerlink" title="背景"></a>背景</h1><p>近期，微信小游戏支持了视频号一键开播，将微信升级到最新版本，打开腾讯系小游戏（如跳一跳、欢乐斗地主等），在右上角菜单就可以看到发起直播的按钮一键成为游戏主播了：<br><img src="/images/android_live_1.png" width="30%"></p>
 <p>微信小游戏出于性能和安全等一系列考虑，运行在一个独立的进程中，在该环境中不会初始化视频号直播相关的模块，这就意味着小游戏的音视频数据必须跨进程传输到主进程进行推流，给我们实现小游戏直播带来了一系列挑战。</p>
 <span id="more"></span>
 <h1 id="视频采集推流"><a href="#视频采集推流" class="headerlink" title="视频采集推流"></a>视频采集推流</h1><h2 id="录屏采集？"><a href="#录屏采集？" class="headerlink" title="录屏采集？"></a>录屏采集？</h2><p>小游戏直播本质上就是把主播手机屏幕上的内容展示给观众，自然而然地我们可以想到采用系统的录屏接口<code>MediaProjection</code>进行视频数据的采集，这种方案有这些优点：</p>
@@ -338,13 +332,14 @@
 <ol>
 <li>需要展示系统授权弹窗（如上图）</li>
 <li>需要谨慎处理切出小游戏后暂停画面推流的情况，否则可能录制到主播的其他界面，有隐私风险</li>
-<li>最关键的一点：<strong>产品设计上需要在小游戏上展示一个评论挂件（如下图），便于主播查看直播评论以及进行互动，录屏直播会让观众也看到这个组件，影响观看体验的同时会暴露一些只有主播才能看到的数据：</strong><br><img src="/images/android_live_3.png" width="30%"></img><br><img src="/images/android_live_4.png" width="30%"></img></li>
+<li>最关键的一点：<strong>产品设计上需要在小游戏上展示一个评论挂件（如下图），便于主播查看直播评论以及进行互动，录屏直播会让观众也看到这个组件，影响观看体验的同时会暴露一些只有主播才能看到的数据：</strong></li>
 </ol>
+<p><img src="/images/android_live_3.png" width="30%"></img><br><img src="/images/android_live_4.png" width="30%"></img></p>
 <p>转念一想，既然小游戏的渲染完全是由我们控制的，为了更好的直播体验，能否将小游戏渲染的内容跨进程传输到主进程来进行推流呢？</p>
 <h2 id="小游戏渲染架构"><a href="#小游戏渲染架构" class="headerlink" title="小游戏渲染架构"></a>小游戏渲染架构</h2><p>为了更好地描述我们采用的方案，这里先简单介绍一下小游戏的渲染架构：<br><img src="/images/android_live_5.png"><br>可以看到图中左半边表示在前台的小游戏进程，其中<code>MagicBrush</code>为小游戏渲染引擎，它接收来自于小游戏代码的渲染指令调用，将画面渲染到在屏的<code>SurfaceView</code>提供的<code>Surface</code>上。整个过程主进程在后台不参与。</p>
 <h2 id="小游戏录屏时的情况"><a href="#小游戏录屏时的情况" class="headerlink" title="小游戏录屏时的情况"></a>小游戏录屏时的情况</h2><p>小游戏之前支持过游戏内容的录制，和直播原理上类似，都需要获取当前小游戏的画面内容，录屏启用时小游戏会切换到如下的模式进行渲染：<br><img src="/images/android_live_6.png"><br>可以看到，<code>MagicBrush</code>的输出目标不再是在屏的<code>SurfaceView</code>，而是<code>Renderer</code>产生的一个<code>SurfaceTexture</code>，这里先介绍一下<code>Renderer</code>的作用：</p>
 <blockquote>
-<p><code>Renderer</code>是一个独立的渲染模块，表示一个独立的GL环境，它可以创建<code>SurfaceTexture</code>作为输入，收到<code>SurfaceTexture</code>的<a target="_blank" rel="noopener" href="https://developer.android.google.cn/reference/kotlin/android/graphics/SurfaceTexture.OnFrameAvailableListener?hl=en#onFrameAvailable(android.graphics.SurfaceTexture)%E5%9B%9E%E8%B0%83%E5%90%8E%E9%80%9A%E8%BF%87[%60updateTexImage%60](%60https://developer.android.google.cn/reference/kotlin/android/graphics/SurfaceTexture?hl=en#updateteximage%60"><code>onFrameAvailable</code></a>方法将图像数据转换为类型是<code>GL_TEXTURE_EXTERNAL_OES</code>的纹理参与后续的渲染过程，并可以将渲染结果输出到另一个<code>Surface</code>上。</p>
+<p><code>Renderer</code>是一个独立的渲染模块，表示一个独立的GL环境，它可以创建<code>SurfaceTexture</code>作为输入，收到<code>SurfaceTexture</code>的[<code>onFrameAvailable</code>](<a target="_blank" rel="noopener" href="https://developer.android.google.cn/reference/kotlin/android/graphics/SurfaceTexture.OnFrameAvailableListener?hl=en#onFrameAvailable(android.graphics.SurfaceTexture)%E5%9B%9E%E8%B0%83%E5%90%8E%E9%80%9A%E8%BF%87[%60updateTexImage%60](%60https://developer.android.google.cn/reference/kotlin/android/graphics/SurfaceTexture?hl=en#updateteximage%60)%E6%96%B9%E6%B3%95%E5%B0%86%E5%9B%BE%E5%83%8F%E6%95%B0%E6%8D%AE%E8%BD%AC%E6%8D%A2%E4%B8%BA%E7%B1%BB%E5%9E%8B%E6%98%AF%60GL_TEXTURE_EXTERNAL_OES%60%E7%9A%84%E7%BA%B9%E7%90%86%E5%8F%82%E4%B8%8E%E5%90%8E%E7%BB%AD%E7%9A%84%E6%B8%B2%E6%9F%93%E8%BF%87%E7%A8%8B%EF%BC%8C%E5%B9%B6%E5%8F%AF%E4%BB%A5%E5%B0%86%E6%B8%B2%E6%9F%93%E7%BB%93%E6%9E%9C%E8%BE%93%E5%87%BA%E5%88%B0%E5%8F%A6%E4%B8%80%E4%B8%AA%60Surface%60%E4%B8%8A%E3%80%82">https://developer.android.google.cn/reference/kotlin/android/graphics/SurfaceTexture.OnFrameAvailableListener?hl=en#onFrameAvailable(android.graphics.SurfaceTexture)回调后通过[`updateTexImage`](`https://developer.android.google.cn/reference/kotlin/android/graphics/SurfaceTexture?hl=en#updateteximage`)方法将图像数据转换为类型是`GL_TEXTURE_EXTERNAL_OES`的纹理参与后续的渲染过程，并可以将渲染结果输出到另一个`Surface`上。</a></p>
 </blockquote>
 <p>下面逐步对图中过程进行解释：</p>
 <ul>
@@ -373,7 +368,7 @@
 <p>后续需要同时支持录屏时，只要稍作改动，将mp4编码器的输入<code>SurfaceTexture</code>也跨进程传递到主进程，再新增一个<code>Renderer</code>渲染纹理到它上面就行了：<br><img src="/images/android_live_9.png"></p>
 <h2 id="兼容性与性能"><a href="#兼容性与性能" class="headerlink" title="兼容性与性能"></a>兼容性与性能</h2><p>到这里，不禁有点担心，跨进程传输和渲染<code>Surface</code>的这套方案的兼容性会不会有问题呢？实际上，虽然并不常见，但是官方文档里面是有说明可以跨进程进行绘制的：</p>
 <blockquote>
-<p>SurfaceView combines a surface and a view. SurfaceView’s view components are composited by SurfaceFlinger (and not the app), enabling rendering from a separate thread/process and isolation from app UI rendering.<br><a target="_blank" rel="noopener" href="https://source.android.com/devices/graphics/architecture#high_level">来源</a></p>
+<p>SurfaceView combines a surface and a view. SurfaceView’s view components are composited by SurfaceFlinger (and not the app), enabling rendering from a separate thread&#x2F;process and isolation from app UI rendering.<br><a target="_blank" rel="noopener" href="https://source.android.com/devices/graphics/architecture#high_level">来源</a></p>
 </blockquote>
 <p>并且Chrome以及Android O以后的系统<code>WebView</code>都有使用跨进程渲染的<a target="_blank" rel="noopener" href="https://android-developers.googleblog.com/2017/06/whats-new-in-webview-security.html">方案</a>。<br>在我们的兼容性测试中，覆盖了Android 5.1及以后的各个主流系统版本和机型，除了Android 5.x机型上出现了跨进程渲染黑屏的问题外，其余均可以正常渲染上屏和推流。</p>
 <p>性能方面，我们使用了webgl水族馆的Demo进行了性能测试，可以看到对于平均帧率的影响在15%左右，主进程的CPU因为渲染和推流有所升高，奇怪的是小游戏进程的CPU开销却出现了一些下降，这里下降的原因暂时还没有确认，怀疑与上屏操作移到主进程相关，也不排除是统计方法的影响。<br><img src="/images/android_live_10.jpg"></p>
@@ -384,8 +379,8 @@
 <li>Android 10(api 29)及以上</li>
 <li>获取了<code>RECORD_AUDIO</code>权限</li>
 <li>通过<code>MediaProjectionManager.createScreenCaptureIntent()</code>进行<code>MediaProjection</code>权限的申请（和<code>MediaProjection</code>录屏共用）</li>
-<li>通过 <code>AudioPlaybackCaptureConfiguration.addMatchingUsage()/AudioPlaybackCaptureConfiguration.excludeUsage() </code>添加/排除要捕获的<code>MEDIA</code>类型</li>
-<li>通过 <code>AudioPlaybackCaptureConfiguration.addMatchingUid() /AudioPlaybackCaptureConfiguration.excludeUid()</code>添加/排除可以捕获的应用的<code>UID</code></li>
+<li>通过 <code>AudioPlaybackCaptureConfiguration.addMatchingUsage()/AudioPlaybackCaptureConfiguration.excludeUsage() </code>添加&#x2F;排除要捕获的<code>MEDIA</code>类型</li>
+<li>通过 <code>AudioPlaybackCaptureConfiguration.addMatchingUid() /AudioPlaybackCaptureConfiguration.excludeUid()</code>添加&#x2F;排除可以捕获的应用的<code>UID</code></li>
 </ul>
 <p><strong>被捕获方 - 可以被捕获的条件</strong></p>
 <ul>
@@ -397,7 +392,7 @@
 </ul>
 <p>总的来说，Android 10及以上可以使用<code>AudioPlaybackCapture</code>方案进行音频捕获，但考虑到Android 10这个系统版本限制过高，最终我们选择了自己来采集并混合小游戏内播放的所有音频。</p>
 <h2 id="跨进程音频数据传输"><a href="#跨进程音频数据传输" class="headerlink" title="跨进程音频数据传输"></a>跨进程音频数据传输</h2><p>现在，老问题又摆在了我们眼前：小游戏混合后的音频数据在小游戏进程，而我们需要把数据传输到主进程进行推流。</p>
-<p>与一般的IPC跨进程通信用于方法调用不同，在这个场景下，我们需要频繁地（40毫秒一次）传输较大的数据块（16毫秒内的数据量在8k左右），同时，由于直播的特性，这个跨进程传输过程的<strong>延迟需要尽可能地低</strong>，否则就会出现音画不同步的情况。为了达到上述目标，我们对<code>Binder</code>、<code>LocalSocket</code>、<code>MMKV</code>、<code>SharedMemory</code>、<code>Pipe</code>这几种IPC方案进行了测试。在搭建的测试环境中，我们在小游戏进程模拟真实的音频传输的过程，每隔16毫秒发送一次序列化后的数据对象，数据对象大小分为3k/4M/10M三挡，在发送前储存时间戳在对象中；在主进程中<strong>接收到数据并完成反序列化为数据对象</strong>的时刻作为结束时间，计算传输延迟。最终得到了如下结果：</p>
+<p>与一般的IPC跨进程通信用于方法调用不同，在这个场景下，我们需要频繁地（40毫秒一次）传输较大的数据块（16毫秒内的数据量在8k左右），同时，由于直播的特性，这个跨进程传输过程的<strong>延迟需要尽可能地低</strong>，否则就会出现音画不同步的情况。为了达到上述目标，我们对<code>Binder</code>、<code>LocalSocket</code>、<code>MMKV</code>、<code>SharedMemory</code>、<code>Pipe</code>这几种IPC方案进行了测试。在搭建的测试环境中，我们在小游戏进程模拟真实的音频传输的过程，每隔16毫秒发送一次序列化后的数据对象，数据对象大小分为3k&#x2F;4M&#x2F;10M三挡，在发送前储存时间戳在对象中；在主进程中<strong>接收到数据并完成反序列化为数据对象</strong>的时刻作为结束时间，计算传输延迟。最终得到了如下结果：</p>
 <p>注：其中<code>XIPCInvoker(Binder)</code>和<code>MMKV</code>在传输较大数据量时耗时过长，不在结果中展示。<br><img src="/images/android_live_11.png"><br>对于各个方案的分析如下（卡顿率表示延迟&gt;2倍平均延迟且&gt;10毫秒的数据占总数的比例）：<br><img src="/images/android_live_12.png"><br>可以看到<code>LocalSocket</code>方案在各个情况下的传输延迟表现都极为优异，差异的原因主要是因为裸二进制数据在跨进程传输到主进程后，仍需要进行一次数据拷贝操作来反序列化为数据对象，而使用<code>LocalSocket</code>时可以借助于<code>ObjectStream</code>和<code>Serializeable</code>来实现流式的拷贝，相比与其他方案的一次性接收数据后再拷贝节约了大量的时间（当然其他方案也可以设计成分块流式传输同时拷贝，但实现起来有一定成本，不如<code>ObjectStream</code>稳定易用）。</p>
 <p>我们也对<code>LocalSocket</code>进行了兼容性与性能测试，未出现不能传输或断开连接的情况，仅在三星S6上平均延迟超过了10毫秒，其余机型延迟均在1毫秒左右，可以满足我们的预期。</p>
 <h3 id="LocalSocket的安全性"><a href="#LocalSocket的安全性" class="headerlink" title="LocalSocket的安全性"></a><code>LocalSocket</code>的安全性</h3><p>常用的<code>Binder</code>的跨进程安全性有系统实现的鉴权机制来保证，<code>LocalSocket</code>作为<a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Unix_domain_socket"><code>Unix domain socket</code></a>的封装，我们必须考虑它的安全性问题。<br>论文<a target="_blank" rel="noopener" href="https://jiayunhan.github.io/material/misuse_ccs16.pdf">The Misuse of Android Unix Domain Sockets and Security Implications</a>较为详细地分析了Android中使用<code>LocalSocket</code>所带来的安全风险，总结论文所述：由于<code>LocalSocket</code>本身缺乏鉴权机制，任意一个应用都可以进行连接，从而截取到数据或是向接收端传递非法数据引发异常。针对这个特点，我们可以做的防御方法有两种：</p>
@@ -423,7 +418,7 @@
 <p>前面提到，我们通过<code>chrt</code>命令设置线程优先级是有效的，但<code>android.os.Process.setThreadPriority</code>这个方法设置的线程优先级对应的是<code>renice</code>这个命令设置的<code>nice</code>值。仔细阅读<code>chrt</code>的<a target="_blank" rel="noopener" href="https://man7.org/linux/man-pages/man1/chrt.1.html">manual</a>后，发现之前测试时的理解有误，之前直接用<code>chrt -p [pid] [priority]</code>的命令设置优先级，却没有设置调度策略这个参数，导致该线程的调度策略从Linux默认的<code>SCHED_OTHER</code>改为了命令缺省设置的<code>SCHED_RR</code>，而<code>SCHED_RR</code>是一种<a target="_blank" rel="noopener" href="https://stackoverflow.com/a/16730634/6915852">“实时策略”</a>，导致线程的调度优先级变得非常高。</p>
 <p>实际上，通过<code>renice</code>（也就是<code>android.os.Process.setThreadPriority</code>）设置的线程优先级，对于后台进程所拥有线程来说没有太大的帮助。其实早有人解释过这一点：</p>
 <blockquote>
-<p>To address this, Android also uses Linux cgroups in a simple way to create more strict foreground vs. background scheduling. The foreground/default cgroup allows thread scheduling as normal. The background cgroup however applies a limit of only some small percent of the total CPU time being available to all threads in that cgroup. Thus if that percentage is 5% and you have 10 background threads all wanting to run and one foreground thread, the 10 background threads together can only take at most 5% of the available CPU cycles from the foreground. (Of course if no foreground thread wants to run, the background threads can use all of the available CPU cycles.)<br><a target="_blank" rel="noopener" href="https://stackoverflow.com/a/8060413/6915852">来源</a></p>
+<p>To address this, Android also uses Linux cgroups in a simple way to create more strict foreground vs. background scheduling. The foreground&#x2F;default cgroup allows thread scheduling as normal. The background cgroup however applies a limit of only some small percent of the total CPU time being available to all threads in that cgroup. Thus if that percentage is 5% and you have 10 background threads all wanting to run and one foreground thread, the 10 background threads together can only take at most 5% of the available CPU cycles from the foreground. (Of course if no foreground thread wants to run, the background threads can use all of the available CPU cycles.)<br><a target="_blank" rel="noopener" href="https://stackoverflow.com/a/8060413/6915852">来源</a></p>
 </blockquote>
 <p>最终，为了提高编码帧率并防止后台主进程被杀，我们最终还是决定直播时在主进程创建一个前台<code>Service</code>。</p>
 <h1 id="总结与展望"><a href="#总结与展望" class="headerlink" title="总结与展望"></a>总结与展望</h1><p>多进程是一把双刃剑，在给我们带来隔离性和性能优势的同时也带来了跨进程通信这一难题，所幸借助系统<code>Surface</code>的能力和多种多样的跨进程方案可以较好地解决小游戏直播中所遇到的问题。当然解决跨进程问题最好的方案是避免跨进程，我们也考虑了将视频号直播的推流模块运行在小游戏进程的方案，但出于改造成本的考虑而没有选择这一方案。</p>
@@ -437,7 +432,7 @@
 
     <footer class="post-footer">
           <div class="reward-container">
-  <div></div>
+  <div>请我一杯咖啡吧！</div>
   <button>
     赞赏
   </button>
@@ -466,7 +461,7 @@
       <a href="https://www.viseator.com/2022/06/08/android_live/" title="【微信小游戏直播】Android跨进程渲染推流实践">https://www.viseator.com/2022/06/08/android_live/</a>
   </li>
   <li class="post-copyright-license">
-    <strong>版权声明： </strong>本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh" rel="noopener" target="_blank"><i class="fab fa-fw fa-creative-commons"></i>BY-NC-SA</a> 许可协议。转载请注明出处！
+      <strong>版权声明： </strong>本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh" rel="noopener" target="_blank"><i class="fab fa-fw fa-creative-commons"></i>BY-NC-SA</a> 许可协议。转载请注明出处！
   </li>
 </ul>
 </div>
@@ -477,13 +472,15 @@
   <div class="social-list">
 
       <div class="social-item">
-        <a target="_blank" class="social-link" href="/images/wechat_channel.jpg">
-          <span class="icon">
-            <i class="fab fa-weixin"></i>
+          <span class="social-link">
+            <span class="icon">
+              <i class="fab fa-weixin"></i>
+            </span>
+
+            <span class="label">微信公众号</span>
           </span>
 
-          <span class="label">微信公众号</span>
-        </a>
+          <img class="social-item-img" src="/images/wechat_channel.jpg">
       </div>
   </div>
 </div>
@@ -496,8 +493,8 @@
 
           <div class="post-nav">
             <div class="post-nav-item">
-                <a href="/2020/07/25/university_2/" rel="prev" title="从开始到微信/支付宝/Airbnb/抖音Offer——我的大学客户端开发学习之路（二）过程——技术学习与个人成长">
-                  <i class="fa fa-chevron-left"></i> 从开始到微信/支付宝/Airbnb/抖音Offer——我的大学客户端开发学习之路（二）过程——技术学习与个人成长
+                <a href="/2020/07/25/university_2/" rel="prev" title="从开始到微信&#x2F;支付宝&#x2F;Airbnb&#x2F;抖音Offer——我的大学客户端开发学习之路（二）过程——技术学习与个人成长">
+                  <i class="fa fa-angle-left"></i> 从开始到微信/支付宝/Airbnb/抖音Offer——我的大学客户端开发学习之路（二）过程——技术学习与个人成长
                 </a>
             </div>
             <div class="post-nav-item">
@@ -519,15 +516,14 @@
   <footer class="footer">
     <div class="footer-inner">
 
-
-<div class="copyright">
-  &copy; 2016 – 
-  <span itemprop="copyrightYear">2022</span>
-  <span class="with-love">
-    <i class="fa fa-rocket"></i>
-  </span>
-  <span class="author" itemprop="copyrightHolder">viseator(吴迪)</span>
-</div>
+  <div class="copyright">
+    &copy; 2016 – 
+    <span itemprop="copyrightYear">2026</span>
+    <span class="with-love">
+      <i class="fa fa-rocket"></i>
+    </span>
+    <span class="author" itemprop="copyrightHolder">viseator(吴迪)</span>
+  </div>
   <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/mist/" rel="noopener" target="_blank">NexT.Mist</a> 强力驱动
   </div>
 
@@ -535,25 +531,20 @@
   </footer>
 
   
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js" integrity="sha256-XL2inqUJaslATFnHdJOi9GfQ60on8Wx1C2H8DYiN1xY=" crossorigin="anonymous"></script>
-<script src="/js/comments.js"></script><script src="/js/utils.js"></script><script src="/js/motion.js"></script><script src="/js/schemes/muse.js"></script><script src="/js/next-boot.js"></script>
+  <div class="toggle sidebar-toggle" role="button">
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+  </div>
+  <div class="back-to-top" role="button" aria-label="返回顶部">
+    <i class="fa fa-arrow-up fa-lg"></i>
+    <span>0%</span>
+  </div>
 
-  
-<script src="https://cdnjs.cloudflare.com/ajax/libs/algoliasearch/4.13.1/algoliasearch-lite.umd.js" integrity="sha256-g68T2rU86flpyzVWWCcZxWGWISTfOXVwEpZgyKOaZ1c=" crossorigin="anonymous"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/instantsearch.js/4.41.0/instantsearch.production.min.js" integrity="sha256-pcI4/FMJoWdUH2NCwYH6FZDY6z/UoWVAqsKjqTpcMx8=" crossorigin="anonymous"></script><script src="/js/third-party/search/algolia-search.js"></script>
-
-
-
-
-
-  
-
-
-  <script class="next-config" data-name="leancloud_visitors" type="application/json">{"enable":true,"app_id":"AAU0wN4LvPrxF8ldkUTOV1ly-gzGzoHsz","app_key":"shxNGHkps7WDMLyCkIKIKSSM","server_url":null,"security":false}</script>
-  <script src="/js/third-party/statistics/lean-analytics.js"></script>
-
-
-<script src="/js/third-party/comments/livere.js"></script>
+<noscript>
+  <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
+</noscript>
+<script src="/js/third-party/comments/livere.js?v=8.29.1" defer></script>
 
 </body>
 </html>
