@@ -8,40 +8,16 @@ document.addEventListener('DOMContentLoaded', () => {
   const input = document.querySelector('.search-input');
   const container = document.querySelector('.search-result-container');
 
-  const siteOrigin = "https://www.viseator.com";
-  const readText = value => {
-    const template = document.createElement("template");
-    template.innerHTML = typeof value === "string" ? value : "";
-    return template.content.textContent;
-  };
-
   const formatHits = data => {
-    if (typeof data.permalink !== "string" || !data.permalink) return "";
-    let url;
-    try {
-      url = new URL(data.permalink, siteOrigin);
-    } catch {
-      return "";
-    }
-    if (url.origin !== siteOrigin || url.username || url.password) return "";
-    const { title, excerpt, excerptStrip, contentStripTruncate } = data._highlightResult || {};
-    const item = document.createElement("li");
-    const link = document.createElement("a");
-    link.href = url.href;
-    link.className = "search-result-title";
-    link.textContent = readText(title?.value) || url.pathname;
-    item.append(link);
+    const { title, excerpt, excerptStrip, contentStripTruncate } = data._highlightResult;
+    let result = `<li><a href="${data.permalink}" class="search-result-title">${title.value}</a>`;
     const content = excerpt?.value || excerptStrip?.value || contentStripTruncate?.value;
     if (content) {
-      const summary = document.createElement("a");
-      const text = document.createElement("p");
-      summary.href = url.href;
-      text.className = "search-result";
-      text.textContent = readText(content).substring(0, 100) + "...";
-      summary.append(text);
-      item.append(summary);
+      const div = document.createElement('div');
+      div.innerHTML = content;
+      result += `<a href="${data.permalink}"><p class="search-result">${div.textContent.substring(0, 100)}...</p></a></li>`;
     }
-    return item.outerHTML;
+    return result;
   };
 
   let latestSearchId = 0;
@@ -70,7 +46,7 @@ document.addEventListener('DOMContentLoaded', () => {
         container.innerHTML = '<div class="search-result-icon"><i class="far fa-frown fa-5x"></i></div>';
       } else {
         const stats = CONFIG.i18n.hits_time
-          .replace('${hits}', Number(data.nbHits) || 0)
+          .replace('${hits}', data.nbHits)
           .replace('${time}', Date.now() - startTime);
         let pagination = '';
         if (data.nbPages > 1) {
